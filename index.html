@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block title %}Dashboard{% endblock %}
+{% block content %}
+<section class="welcome-row">
+  <div><div class="eyebrow">YOUR CREATIVE JOURNEY STARTS HERE</div><h1>Welcome back, {{ name }}</h1><p class="muted">Build your Photoshop skills one lesson and challenge at a time.</p></div>
+  <form class="name-form" action="{{ url_for('start') }}" method="post"><input name="name" placeholder="Set your display name" aria-label="Display name"><button class="btn btn-quiet">Update name</button></form>
+</section>
+<section class="hero-card">
+  <div class="hero-copy"><div class="pill pill-blue"> CREATIVE SKILLS • LEVEL {{ (xp // 100) + 1 }}</div><h2>Turn curiosity into creativity.</h2><p>Explore Photoshop tools, practice real design decisions, and earn XP as you learn.</p><a class="btn btn-primary" href="#modules">Explore learning path <span>→</span></a></div>
+  <div class="hero-art"><div class="art-window"><div class="art-top"><i></i><i></i><i></i><span>Creative workspace</span></div><div class="art-canvas"><div class="art-word">CREATE<br><em>something</em><br>AMAZING.</div></div></div></div>
+</section>
+<section class="stats-grid">
+  <div class="stat-card"><div><small>TOTAL EXPERIENCE</small><strong>{{ xp }} <small>XP</small></strong><span>Keep earning points</span></div></div>
+  <div class="stat-card"><div><small>COMPLETED MODULES</small><strong>{{ completed|length }} <small>/ {{ modules|length }}</small></strong><span>Learning milestones</span></div></div>
+  <div class="stat-card"><div><small>YOUR LEVEL</small><strong>{{ (xp // 100) + 1 }}</strong><span>{{ 100 - (xp % 100) }} XP to next level</span></div></div>
+</section>
+<section id="modules" class="section-heading"><div><div class="eyebrow">YOUR LEARNING PATH</div><h2>Explore the modules</h2><p class="muted">Learn a concept, then test what you know.</p></div><span class="section-count">{{ modules|length }} MODULES</span></section>
+<section class="module-grid">
+{% for m in modules %}
+  <article class="module-card">
+    <div class="module-card-top"><div class="module-category">MODULE {{ m.id }}</div>{% if m.id in completed %}<span class="status status-done">✓ Completed</span>{% else %}<span class="status">{{ m.level }}</span>{% endif %}</div>
+    <h3>{{ m.title }}</h3><p>{{ m.description }}</p>
+    <div class="module-meta"><span>{{ m.lessons|length }} lessons</span><span>{{ m.quiz|length }}-question quiz</span></div>
+    <div class="card-progress"><span style="width:{{ 100 if m.id in completed else (scores.get(m.id|string,0) / m.quiz|length * 100)|int }}%"></span></div>
+    <a class="card-link" href="{{ url_for('module', module_id=m.id) }}">Open module <span>→</span></a>
+  </article>
+{% endfor %}
+</section>
+<section class="bottom-banner"><div><div class="eyebrow">READY FOR A CHALLENGE?</div><h2>Put your tool knowledge to the test.</h2><p>Choose the right Photoshop tool for everyday editing situations.</p></div><a class="btn btn-primary" href="{{ url_for('activity') }}">Start practice <span>→</span></a></section>
+{% endblock %}

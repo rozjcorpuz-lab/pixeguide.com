@@ -1,0 +1,5233 @@
+[
+ {
+  "id": 1,
+  "title": "Getting to Know Adobe Photoshop",
+  "description": "Adobe Photoshop is an image-editing and graphic-design application developed by Adobe. It is used to create, edit, enhance, and combine visual elements such as photographs, illustrations, text, and shapes. In this module, you will become familiar with the Photoshop interface and the basic areas used when working on a project.",
+  "objectives": [
+   "Define Adobe Photoshop and describe common uses of the software.",
+   "Identify the main parts of the Photoshop workspace.",
+   "Explain the functions of the Toolbar, Menu Bar, Options Bar, and Panels.",
+   "Recognize the purpose of layers and common file formats."
+  ],
+  "lessons": [
+   [
+    "What is Adobe Photoshop?",
+    "Photoshop is commonly used for photo correction, poster design, digital artwork, social media graphics, and image manipulation. For example, a user can brighten a dark photograph, remove an unwanted object, add a title, or combine several images to create a poster."
+   ],
+   [
+    "The Photoshop workspace",
+    "The workspace is the main working environment. The Document Window displays the open image or design. The Toolbar contains editing tools. The Menu Bar provides commands such as File, Edit, Image, Layer, Type, Select, Filter, View, Window, and Help. The Options Bar displays settings for the currently selected tool. Panels provide controls for layers, color, properties, history, and other features."
+   ],
+   [
+    "The Toolbar",
+    "The Toolbar is usually positioned along the left side of the workspace. It contains tools for selecting, moving, cropping, painting, retouching, drawing, and adding text. Some icons contain grouped tools; click and hold an icon to see related tools."
+   ],
+   [
+    "Panels and Options Bar",
+    "The Layers Panel displays the separate elements in a project. The Properties Panel shows settings for a selected layer or object. The Color panel helps choose colors, while the History panel lists recent actions. The Options Bar changes depending on the selected tool. For example, it may show brush size for the Brush Tool or font settings for the Type Tool."
+   ],
+   [
+    "The Menu Bar",
+    "File is used to create, open, save, and export documents. Edit contains commands such as undo, copy, and paste. Image includes image-size and adjustment commands. Layer manages layers. Type provides text controls. Select manages selections. Filter applies effects. View controls zoom and guides. Window manages panels, and Help provides assistance."
+   ],
+   [
+    "Layers: a basic introduction",
+    "Layers work like separate transparent sheets stacked together. A background, photograph, text, and decorative shape can each be placed on a different layer. Separate layers make it easier to move or edit one element without directly changing the others."
+   ],
+   [
+    "Creating and saving a document",
+    "To create a document, choose File > New, enter the required dimensions and other settings, then select Create. To open an image, choose File > Open and locate the file. To save an editable project, use File > Save As and choose PSD. Export or save a copy as JPEG or PNG when you need an image to share."
+   ],
+   [
+    "Common file formats",
+    "PSD: Photoshop format; keeps editable layers and project information.\nJPEG/JPG: Common format for photographs; generally does not preserve separate editable layers.\nPNG: Useful for graphics and images that need transparency.\nGIF: Supports simple animation and a limited color palette.\nTIFF: Often used for high-quality image storage and print workflows.\nPDF: Useful for sharing documents and designs in a widely viewable format."
+   ]
+  ],
+  "activity": "Open Photoshop and identify the Document Window, Toolbar, Menu Bar, Options Bar, and Layers Panel. Create a new document, add a text layer, and save the project as My_First_Photoshop_Project.psd.\n",
+  "tip": "Work slowly and test the feature on a practice document. If you are unsure about a result, undo the action or return to the original copy. Save your project regularly.",
+  "quiz": [
+   {
+    "q": "What kind of application is Adobe Photoshop?",
+    "choices": [
+     "A spreadsheet program",
+     "An image-editing and graphic-design application",
+     "A presentation-only program",
+     "A database management system"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "True or False: Adobe Photoshop is an image-editing and graphic-design application.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Adobe Photoshop is an image-editing and graphic-design application.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: What kind of application is Adobe Photoshop?",
+    "choices": [
+     "A spreadsheet program",
+     "An image-editing and graphic-design application",
+     "A presentation-only program",
+     "A database management system"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Review: What kind of application is Adobe Photoshop?",
+    "choices": [
+     "A spreadsheet program",
+     "An image-editing and graphic-design application",
+     "A presentation-only program",
+     "A database management system"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which task is a common use of Photoshop?",
+    "choices": [
+     "Calculating a class average",
+     "Writing computer code",
+     "Correcting a photograph",
+     "Managing attendance records"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "True or False: Photoshop can be used for photo correction.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Photoshop can be used for photo correction.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Which task is a common use of Photoshop?",
+    "choices": [
+     "Calculating a class average",
+     "Writing computer code",
+     "Correcting a photograph",
+     "Managing attendance records"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Review: Which task is a common use of Photoshop?",
+    "choices": [
+     "Calculating a class average",
+     "Writing computer code",
+     "Correcting a photograph",
+     "Managing attendance records"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which project can be created in Photoshop?",
+    "choices": [
+     "A poster for a school event",
+     "A computer operating system",
+     "A spreadsheet formula",
+     "A network cable"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "True or False: Photoshop can be used to create posters and social media graphics.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Photoshop can be used to create posters and social media graphics.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Which project can be created in Photoshop?",
+    "choices": [
+     "A poster for a school event",
+     "A computer operating system",
+     "A spreadsheet formula",
+     "A network cable"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Review: Which project can be created in Photoshop?",
+    "choices": [
+     "A poster for a school event",
+     "A computer operating system",
+     "A spreadsheet formula",
+     "A network cable"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where can you see the image or design you are currently editing?",
+    "choices": [
+     "History Panel",
+     "Document Window",
+     "Options Bar",
+     "Menu Bar"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "True or False: The Document Window displays the open image or design.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? The Document Window displays the open image or design.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Where can you see the image or design you are currently editing?",
+    "choices": [
+     "History Panel",
+     "Document Window",
+     "Options Bar",
+     "Menu Bar"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Review: Where can you see the image or design you are currently editing?",
+    "choices": [
+     "History Panel",
+     "Document Window",
+     "Options Bar",
+     "Menu Bar"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the main purpose of the Toolbar?",
+    "choices": [
+     "To show recent actions only",
+     "To display file information only",
+     "To contain tools for editing",
+     "To export every file automatically"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "True or False: The Toolbar contains editing tools.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? The Toolbar contains editing tools.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: What is the main purpose of the Toolbar?",
+    "choices": [
+     "To show recent actions only",
+     "To display file information only",
+     "To contain tools for editing",
+     "To export every file automatically"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Review: What is the main purpose of the Toolbar?",
+    "choices": [
+     "To show recent actions only",
+     "To display file information only",
+     "To contain tools for editing",
+     "To export every file automatically"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Where is the Toolbar usually located in the workspace?",
+    "choices": [
+     "Along the left side",
+     "At the bottom of the screen only",
+     "Inside the Layers Panel",
+     "At the top-right corner only"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "True or False: The Toolbar is usually positioned along the left side.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? The Toolbar is usually positioned along the left side.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Where is the Toolbar usually located in the workspace?",
+    "choices": [
+     "Along the left side",
+     "At the bottom of the screen only",
+     "Inside the Layers Panel",
+     "At the top-right corner only"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Review: Where is the Toolbar usually located in the workspace?",
+    "choices": [
+     "Along the left side",
+     "At the bottom of the screen only",
+     "Inside the Layers Panel",
+     "At the top-right corner only"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the Options Bar commonly show?",
+    "choices": [
+     "The computer's battery level",
+     "Settings for the selected tool",
+     "A list of saved passwords",
+     "The final exported image"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "True or False: The Options Bar displays settings for the selected tool.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? The Options Bar displays settings for the selected tool.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: What does the Options Bar commonly show?",
+    "choices": [
+     "The computer's battery level",
+     "Settings for the selected tool",
+     "A list of saved passwords",
+     "The final exported image"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Review: What does the Options Bar commonly show?",
+    "choices": [
+     "The computer's battery level",
+     "Settings for the selected tool",
+     "A list of saved passwords",
+     "The final exported image"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which panel helps you view and manage separate project elements?",
+    "choices": [
+     "Color Panel",
+     "History Panel",
+     "Layers Panel",
+     "Properties Panel"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "True or False: The Layers Panel displays separate elements in a project.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? The Layers Panel displays separate elements in a project.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Which panel helps you view and manage separate project elements?",
+    "choices": [
+     "Color Panel",
+     "History Panel",
+     "Layers Panel",
+     "Properties Panel"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Review: Which panel helps you view and manage separate project elements?",
+    "choices": [
+     "Color Panel",
+     "History Panel",
+     "Layers Panel",
+     "Properties Panel"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Where can you find commands such as File, Edit, Image, and Layer?",
+    "choices": [
+     "Toolbar",
+     "Document Window",
+     "Layers Panel",
+     "Menu Bar"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "True or False: The Menu Bar contains commands such as File, Edit, Image, Layer, and Type.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? The Menu Bar contains commands such as File, Edit, Image, Layer, and Type.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Where can you find commands such as File, Edit, Image, and Layer?",
+    "choices": [
+     "Toolbar",
+     "Document Window",
+     "Layers Panel",
+     "Menu Bar"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Review: Where can you find commands such as File, Edit, Image, and Layer?",
+    "choices": [
+     "Toolbar",
+     "Document Window",
+     "Layers Panel",
+     "Menu Bar"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which comparison best explains how layers work?",
+    "choices": [
+     "Separate transparent sheets stacked together",
+     "One flattened photograph that cannot be changed",
+     "Folders inside the computer",
+     "A list of keyboard shortcuts"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "True or False: Layers act like separate transparent sheets stacked together.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Layers act like separate transparent sheets stacked together.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Which comparison best explains how layers work?",
+    "choices": [
+     "Separate transparent sheets stacked together",
+     "One flattened photograph that cannot be changed",
+     "Folders inside the computer",
+     "A list of keyboard shortcuts"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Review: Which comparison best explains how layers work?",
+    "choices": [
+     "Separate transparent sheets stacked together",
+     "One flattened photograph that cannot be changed",
+     "Folders inside the computer",
+     "A list of keyboard shortcuts"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "title": "Understanding Selection Tools",
+  "description": "Selection tools allow you to isolate a specific area or object in an image. Once an area is selected, you can edit, move, copy, delete, recolor, or apply effects to that area without applying the same change to the entire image. Learning to make accurate selections is an important step in many Photoshop tasks.",
+  "objectives": [
+   "Explain why selections are used in image editing.",
+   "Identify common selection tools and describe their functions.",
+   "Create, add to, subtract from, and clear a selection.",
+   "Use a selection to make a basic isolated edit."
+  ],
+  "lessons": [
+   [
+    "What is a selection?",
+    "A selection is a temporary boundary around part of an image. Photoshop commonly displays the boundary as a moving dashed line, sometimes called marching ants. The selection helps limit an edit to the chosen area. It does not automatically separate the object onto its own layer."
+   ],
+   [
+    "Marquee Tools",
+    "The Rectangular Marquee Tool creates rectangular or square selections. The Elliptical Marquee Tool creates oval or circular selections. These tools are useful for selecting simple geometric areas, such as a sign, a circular object, or part of a photograph."
+   ],
+   [
+    "Lasso Tools",
+    "The Lasso Tool lets you draw a freehand selection. The Polygonal Lasso Tool creates a selection using straight segments and is useful for objects with angular edges. The Magnetic Lasso Tool can help follow edges with contrasting colors, although results may need refinement."
+   ],
+   [
+    "Object and Quick Selection tools",
+    "The Object Selection Tool can identify an object within a drawn area. The Quick Selection Tool lets you paint over an area to expand a selection based on nearby colors and textures. The Magic Wand Tool selects areas with similar colors. The result depends on image contrast and settings such as tolerance."
+   ],
+   [
+    "Selection controls",
+    "Use the add-to-selection option to include more areas and the subtract-from-selection option to remove unwanted areas. Choose Select > Deselect or use Ctrl + D (Windows) to clear the current selection. In many cases, Select and Mask can help refine edges, especially around hair or soft details."
+   ],
+   [
+    "Practical selection tips",
+    "Zoom in when working around detailed edges. Use a suitable tool for the shape of the object. If the selection is imperfect, refine it rather than immediately deleting pixels. Save a duplicate layer before making major edits."
+   ],
+   [
+    "Selection tool / feature",
+    "T: \ny: \np: \ni: \nc: \na: \nl: \n: \nu: \ns: \ne: "
+   ],
+   [
+    "Common Selection Tools",
+    "Rectangular/Elliptical Marquee: Selects square, rectangular, circular, or oval areas.\nLasso: Draws a freehand selection.\nPolygonal Lasso: Selects areas with straight-edged boundaries.\nObject Selection: Helps select a recognizable object.\nQuick Selection: Paints over an area to build a selection.\nMagic Wand: Selects similarly colored areas.\nSelect and Mask: Refines selection edges."
+   ]
+  ],
+  "activity": "Open a photograph containing a clearly visible object. Use the Object Selection or Quick Selection Tool to select the object. Zoom in and refine any missed or extra areas. Copy the selected object to a new layer, then hide and show that layer to inspect the result. Save as Selection_Practice.psd.\n",
+  "tip": "Work slowly and test the feature on a practice document. If you are unsure about a result, undo the action or return to the original copy. Save your project regularly.",
+  "quiz": [
+   {
+    "q": "What is a selection in Photoshop?",
+    "choices": [
+     "A permanent filter",
+     "A temporary boundary around an image area",
+     "A file format",
+     "A type of font"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "True or False: A selection is a temporary boundary around part of an image.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? A selection is a temporary boundary around part of an image.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: What is a selection in Photoshop?",
+    "choices": [
+     "A permanent filter",
+     "A temporary boundary around an image area",
+     "A file format",
+     "A type of font"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Review: What is a selection in Photoshop?",
+    "choices": [
+     "A permanent filter",
+     "A temporary boundary around an image area",
+     "A file format",
+     "A type of font"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why do editors use selections?",
+    "choices": [
+     "To close Photoshop",
+     "To change the computer display",
+     "To limit an edit to a chosen area",
+     "To automatically save a PSD"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "True or False: A selection limits edits to the chosen area.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? A selection limits edits to the chosen area.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Why do editors use selections?",
+    "choices": [
+     "To close Photoshop",
+     "To change the computer display",
+     "To limit an edit to a chosen area",
+     "To automatically save a PSD"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Review: Why do editors use selections?",
+    "choices": [
+     "To close Photoshop",
+     "To change the computer display",
+     "To limit an edit to a chosen area",
+     "To automatically save a PSD"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which tool creates a rectangular selection?",
+    "choices": [
+     "Lasso Tool",
+     "Magic Wand Tool",
+     "Object Selection Tool",
+     "Rectangular Marquee Tool"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "True or False: The Rectangular Marquee Tool creates rectangular or square selections.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? The Rectangular Marquee Tool creates rectangular or square selections.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Which tool creates a rectangular selection?",
+    "choices": [
+     "Lasso Tool",
+     "Magic Wand Tool",
+     "Object Selection Tool",
+     "Rectangular Marquee Tool"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Review: Which tool creates a rectangular selection?",
+    "choices": [
+     "Lasso Tool",
+     "Magic Wand Tool",
+     "Object Selection Tool",
+     "Rectangular Marquee Tool"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which tool is best for making a circular selection?",
+    "choices": [
+     "Elliptical Marquee Tool",
+     "Polygonal Lasso Tool",
+     "Quick Selection Tool",
+     "Crop Tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "True or False: The Elliptical Marquee Tool creates oval or circular selections.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? The Elliptical Marquee Tool creates oval or circular selections.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Which tool is best for making a circular selection?",
+    "choices": [
+     "Elliptical Marquee Tool",
+     "Polygonal Lasso Tool",
+     "Quick Selection Tool",
+     "Crop Tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Review: Which tool is best for making a circular selection?",
+    "choices": [
+     "Elliptical Marquee Tool",
+     "Polygonal Lasso Tool",
+     "Quick Selection Tool",
+     "Crop Tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which tool lets you draw a selection freehand?",
+    "choices": [
+     "Move Tool",
+     "Lasso Tool",
+     "Type Tool",
+     "Brush Tool"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "True or False: The Lasso Tool allows freehand selection.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? The Lasso Tool allows freehand selection.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Which tool lets you draw a selection freehand?",
+    "choices": [
+     "Move Tool",
+     "Lasso Tool",
+     "Type Tool",
+     "Brush Tool"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Review: Which tool lets you draw a selection freehand?",
+    "choices": [
+     "Move Tool",
+     "Lasso Tool",
+     "Type Tool",
+     "Brush Tool"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which tool is useful for selecting an object with angular edges?",
+    "choices": [
+     "Elliptical Marquee Tool",
+     "Quick Selection Tool",
+     "Polygonal Lasso Tool",
+     "Eraser Tool"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "True or False: The Polygonal Lasso Tool creates selections using straight segments.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? The Polygonal Lasso Tool creates selections using straight segments.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Which tool is useful for selecting an object with angular edges?",
+    "choices": [
+     "Elliptical Marquee Tool",
+     "Quick Selection Tool",
+     "Polygonal Lasso Tool",
+     "Eraser Tool"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Review: Which tool is useful for selecting an object with angular edges?",
+    "choices": [
+     "Elliptical Marquee Tool",
+     "Quick Selection Tool",
+     "Polygonal Lasso Tool",
+     "Eraser Tool"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which tool can help follow an object's edge when there is contrast?",
+    "choices": [
+     "Crop Tool",
+     "Move Tool",
+     "Rectangular Marquee Tool",
+     "Magnetic Lasso Tool"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "True or False: The Magnetic Lasso Tool can help follow edges with contrast.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? The Magnetic Lasso Tool can help follow edges with contrast.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Which tool can help follow an object's edge when there is contrast?",
+    "choices": [
+     "Crop Tool",
+     "Move Tool",
+     "Rectangular Marquee Tool",
+     "Magnetic Lasso Tool"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Review: Which tool can help follow an object's edge when there is contrast?",
+    "choices": [
+     "Crop Tool",
+     "Move Tool",
+     "Rectangular Marquee Tool",
+     "Magnetic Lasso Tool"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which tool can identify an object inside an area you draw around it?",
+    "choices": [
+     "Object Selection Tool",
+     "Gradient Tool",
+     "Hand Tool",
+     "Type Tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "True or False: The Object Selection Tool can identify an object within a drawn area.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? The Object Selection Tool can identify an object within a drawn area.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Which tool can identify an object inside an area you draw around it?",
+    "choices": [
+     "Object Selection Tool",
+     "Gradient Tool",
+     "Hand Tool",
+     "Type Tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Review: Which tool can identify an object inside an area you draw around it?",
+    "choices": [
+     "Object Selection Tool",
+     "Gradient Tool",
+     "Hand Tool",
+     "Type Tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How do you commonly use the Quick Selection Tool?",
+    "choices": [
+     "Type a heading",
+     "Paint over the area to expand the selection",
+     "Rotate the canvas",
+     "Change the document size"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "True or False: The Quick Selection Tool expands a selection as you paint over an area.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? The Quick Selection Tool expands a selection as you paint over an area.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: How do you commonly use the Quick Selection Tool?",
+    "choices": [
+     "Type a heading",
+     "Paint over the area to expand the selection",
+     "Rotate the canvas",
+     "Change the document size"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Review: How do you commonly use the Quick Selection Tool?",
+    "choices": [
+     "Type a heading",
+     "Paint over the area to expand the selection",
+     "Rotate the canvas",
+     "Change the document size"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does Ctrl + D do on Windows when a selection is active?",
+    "choices": [
+     "Duplicates the whole document",
+     "Deletes the selected layer",
+     "Deselects the active selection",
+     "Opens the Brush Settings"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "True or False: Ctrl + D on Windows deselects the active selection.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Ctrl + D on Windows deselects the active selection.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: What does Ctrl + D do on Windows when a selection is active?",
+    "choices": [
+     "Duplicates the whole document",
+     "Deletes the selected layer",
+     "Deselects the active selection",
+     "Opens the Brush Settings"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Review: What does Ctrl + D do on Windows when a selection is active?",
+    "choices": [
+     "Duplicates the whole document",
+     "Deletes the selected layer",
+     "Deselects the active selection",
+     "Opens the Brush Settings"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "title": "Working with the Move and Crop Tools",
+  "description": "The Move Tool and Crop Tool help arrange and improve the composition of an image. The Move Tool repositions layers and selected objects, while the Crop Tool trims unwanted outer areas and changes the framing of an image. These tools are often used when preparing photographs, posters, and other designs.",
+  "objectives": [
+   "Describe the purpose of the Move Tool and Crop Tool.",
+   "Move and align a layer or object in a document.",
+   "Crop an image while considering its composition.",
+   "Recognize when to use a fixed aspect ratio."
+  ],
+  "lessons": [
+   [
+    "The Move Tool",
+    "The Move Tool is used to reposition layers, selections, and objects. Select the layer you want to move in the Layers Panel, choose the Move Tool, and drag the object in the Document Window. If the wrong layer is selected, a different object may move."
+   ],
+   [
+    "Move Tool options",
+    "Depending on the Photoshop version and settings, the Options Bar may include Auto-Select and alignment or distribution controls. Auto-Select can help select a layer by clicking its visible content, but it may also cause you to select the wrong layer. Turn it off when you need to work with a specific layer."
+   ],
+   [
+    "The Crop Tool",
+    "The Crop Tool removes unwanted outer areas and changes how an image is framed. Select the Crop Tool, adjust the crop boundary, reposition or resize it, and confirm the crop. The Options Bar may offer aspect-ratio presets, straighten controls, and crop settings."
+   ],
+   [
+    "Aspect ratio and composition",
+    "An aspect ratio describes the proportional relationship between width and height, such as square 1:1 or widescreen 16:9. Choose a ratio that suits the intended use. Keep the main subject visible and avoid cropping important details unintentionally."
+   ],
+   [
+    "Non-destructive cropping",
+    "Where available, keep Delete Cropped Pixels turned off to preserve cropped areas so the crop can be adjusted later. Save a separate copy before making major changes. The exact options may vary by Photoshop version."
+   ]
+  ],
+  "activity": "Open a practice photograph. Use the Move Tool to reposition an object on a separate layer. Then use the Crop Tool to improve the framing. Try a square crop and a landscape crop, and compare how each changes the composition. Save the file as Move_Crop_Practice.psd.\n",
+  "tip": "Work slowly and test the feature on a practice document. If you are unsure about a result, undo the action or return to the original copy. Save your project regularly.",
+  "quiz": [
+   {
+    "q": "What is the main purpose of the Move Tool?",
+    "choices": [
+     "To adjust saturation",
+     "To add text",
+     "To erase pixels",
+     "To reposition an object or layer"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "True or False: The Move Tool repositions layers, selections, and objects.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? The Move Tool repositions layers, selections, and objects.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: What is the main purpose of the Move Tool?",
+    "choices": [
+     "To adjust saturation",
+     "To add text",
+     "To erase pixels",
+     "To reposition an object or layer"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Review: What is the main purpose of the Move Tool?",
+    "choices": [
+     "To adjust saturation",
+     "To add text",
+     "To erase pixels",
+     "To reposition an object or layer"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Before moving an object on a specific layer, what should you check?",
+    "choices": [
+     "That the correct layer is selected",
+     "That the History Panel is closed",
+     "That the file is exported",
+     "That all layers are merged"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "True or False: Select the intended layer in the Layers Panel before moving it.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Select the intended layer in the Layers Panel before moving it.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Before moving an object on a specific layer, what should you check?",
+    "choices": [
+     "That the correct layer is selected",
+     "That the History Panel is closed",
+     "That the file is exported",
+     "That all layers are merged"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Review: Before moving an object on a specific layer, what should you check?",
+    "choices": [
+     "That the correct layer is selected",
+     "That the History Panel is closed",
+     "That the file is exported",
+     "That all layers are merged"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What can Auto-Select help you do?",
+    "choices": [
+     "Crop to a circle",
+     "Select a layer by clicking its visible content",
+     "Change image resolution",
+     "Add a text shadow"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "True or False: The Auto-Select option can select a layer by clicking visible content.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? The Auto-Select option can select a layer by clicking visible content.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: What can Auto-Select help you do?",
+    "choices": [
+     "Crop to a circle",
+     "Select a layer by clicking its visible content",
+     "Change image resolution",
+     "Add a text shadow"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Review: What can Auto-Select help you do?",
+    "choices": [
+     "Crop to a circle",
+     "Select a layer by clicking its visible content",
+     "Change image resolution",
+     "Add a text shadow"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the Crop Tool primarily do?",
+    "choices": [
+     "Paints over a photo",
+     "Creates a new font",
+     "Trims unwanted outer areas of an image",
+     "Changes the foreground color"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "True or False: The Crop Tool trims unwanted outer areas.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? The Crop Tool trims unwanted outer areas.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: What does the Crop Tool primarily do?",
+    "choices": [
+     "Paints over a photo",
+     "Creates a new font",
+     "Trims unwanted outer areas of an image",
+     "Changes the foreground color"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Review: What does the Crop Tool primarily do?",
+    "choices": [
+     "Paints over a photo",
+     "Creates a new font",
+     "Trims unwanted outer areas of an image",
+     "Changes the foreground color"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "After choosing the Crop Tool, what can you adjust?",
+    "choices": [
+     "Only the layer name",
+     "Only the text color",
+     "Only the brush size",
+     "The crop boundary"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "True or False: The crop boundary can be resized and repositioned.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? The crop boundary can be resized and repositioned.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: After choosing the Crop Tool, what can you adjust?",
+    "choices": [
+     "Only the layer name",
+     "Only the text color",
+     "Only the brush size",
+     "The crop boundary"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Review: After choosing the Crop Tool, what can you adjust?",
+    "choices": [
+     "Only the layer name",
+     "Only the text color",
+     "Only the brush size",
+     "The crop boundary"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does aspect ratio describe?",
+    "choices": [
+     "The proportion between width and height",
+     "The number of layers",
+     "The brightness of a photo",
+     "The size of a brush tip"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "True or False: An aspect ratio is the proportional relationship between width and height.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? An aspect ratio is the proportional relationship between width and height.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: What does aspect ratio describe?",
+    "choices": [
+     "The proportion between width and height",
+     "The number of layers",
+     "The brightness of a photo",
+     "The size of a brush tip"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Review: What does aspect ratio describe?",
+    "choices": [
+     "The proportion between width and height",
+     "The number of layers",
+     "The brightness of a photo",
+     "The size of a brush tip"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which aspect ratio represents a square?",
+    "choices": [
+     "16:9",
+     "1:1",
+     "4:3",
+     "3:2"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "True or False: A square format has a 1:1 aspect ratio.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? A square format has a 1:1 aspect ratio.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Which aspect ratio represents a square?",
+    "choices": [
+     "16:9",
+     "1:1",
+     "4:3",
+     "3:2"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Review: Which aspect ratio represents a square?",
+    "choices": [
+     "16:9",
+     "1:1",
+     "4:3",
+     "3:2"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which ratio is commonly associated with widescreen layouts?",
+    "choices": [
+     "1:1",
+     "3:2",
+     "16:9",
+     "2:3"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "True or False: A widescreen format commonly uses 16:9.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? A widescreen format commonly uses 16:9.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Which ratio is commonly associated with widescreen layouts?",
+    "choices": [
+     "1:1",
+     "3:2",
+     "16:9",
+     "2:3"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Review: Which ratio is commonly associated with widescreen layouts?",
+    "choices": [
+     "1:1",
+     "3:2",
+     "16:9",
+     "2:3"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What should you check when framing a photograph?",
+    "choices": [
+     "That every edge is removed",
+     "That the image is stretched",
+     "That the subject is hidden",
+     "That the main subject remains visible"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "True or False: Keep the main subject visible when cropping.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Keep the main subject visible when cropping.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: What should you check when framing a photograph?",
+    "choices": [
+     "That every edge is removed",
+     "That the image is stretched",
+     "That the subject is hidden",
+     "That the main subject remains visible"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Review: What should you check when framing a photograph?",
+    "choices": [
+     "That every edge is removed",
+     "That the image is stretched",
+     "That the subject is hidden",
+     "That the main subject remains visible"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is a useful precaution before making major image changes?",
+    "choices": [
+     "Keep an untouched or duplicate copy",
+     "Delete the original immediately",
+     "Flatten all layers first",
+     "Close the document without saving"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "True or False: Keeping an original or duplicate layer can make cropping safer.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Keeping an original or duplicate layer can make cropping safer.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: What is a useful precaution before making major image changes?",
+    "choices": [
+     "Keep an untouched or duplicate copy",
+     "Delete the original immediately",
+     "Flatten all layers first",
+     "Close the document without saving"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Review: What is a useful precaution before making major image changes?",
+    "choices": [
+     "Keep an untouched or duplicate copy",
+     "Delete the original immediately",
+     "Flatten all layers first",
+     "Close the document without saving"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "title": "Introduction to Layers and Layer Management",
+  "description": "Layers help keep a Photoshop project organized. Instead of placing every element directly on one image, you can separate photographs, text, shapes, and effects into individual layers. This makes it easier to edit a design, test changes, and correct mistakes.",
+  "objectives": [
+   "Explain the purpose of layers.",
+   "Create, rename, duplicate, hide, show, and delete layers.",
+   "Change layer order and understand opacity.",
+   "Recognize the difference between common layer types."
+  ],
+  "lessons": [
+   [
+    "How layers work",
+    "Imagine a stack of transparent sheets. Each sheet contains one part of the design, and the sheets combine to create the final image. A layer higher in the Layers Panel usually appears in front of layers below it."
+   ],
+   [
+    "Creating and naming layers",
+    "Use the New Layer button in the Layers Panel or the Layer menu to add a layer. Double-click a layer name to rename it. Descriptive names such as Background, Main Photo, Title, and Decorations make a project easier to understand."
+   ],
+   [
+    "Reordering layers",
+    "Drag a layer up or down in the Layers Panel to change its stacking order. If a title is hidden behind a photograph, move the title layer above the photograph layer."
+   ],
+   [
+    "Visibility and deletion",
+    "Select the eye icon beside a layer to hide or show it. To remove a layer, select it and use the Delete Layer control. Hiding a layer is useful when comparing versions without permanently removing content."
+   ],
+   [
+    "Duplicating and grouping",
+    "Duplicate a layer to create a copy before editing. Group related layers to keep a complex project organized. For example, place all text layers in a group called Text and decorative shapes in a group called Decorations."
+   ],
+   [
+    "Opacity and layer effects",
+    "Opacity controls how transparent a layer appears. Lower opacity makes the layer more see-through. Layer styles, such as drop shadow or stroke, can add visual effects. Use effects carefully so they support rather than distract from the design."
+   ],
+   [
+    "Common layer types",
+    "Pixel layers contain image or painted pixels. Type layers contain editable text. Shape layers contain vector-based shapes. Adjustment layers change image appearance without directly changing the original pixel layer."
+   ]
+  ],
+  "activity": "Create a new document. Add a background, a photograph, a shape, and a text element on separate layers. Rename each layer, change their order, hide and show them, and adjust the opacity of one layer. Save as Layer_Management_Practice.psd.\n",
+  "tip": "Work slowly and test the feature on a practice document. If you are unsure about a result, undo the action or return to the original copy. Save your project regularly.",
+  "quiz": [
+   {
+    "q": "Why are layers useful in a Photoshop project?",
+    "choices": [
+     "They prevent all editing",
+     "They allow elements to be edited separately",
+     "They automatically correct spelling",
+     "They replace the need to save"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "True or False: Layers keep elements separate so they can be edited independently.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Layers keep elements separate so they can be edited independently.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Why are layers useful in a Photoshop project?",
+    "choices": [
+     "They prevent all editing",
+     "They allow elements to be edited separately",
+     "They automatically correct spelling",
+     "They replace the need to save"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Review: Why are layers useful in a Photoshop project?",
+    "choices": [
+     "They prevent all editing",
+     "They allow elements to be edited separately",
+     "They automatically correct spelling",
+     "They replace the need to save"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Where do you view and manage a document's layers?",
+    "choices": [
+     "Options Bar",
+     "Color Picker",
+     "Layers Panel",
+     "Menu Bar"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "True or False: The Layers Panel displays the layers in a document.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? The Layers Panel displays the layers in a document.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Where do you view and manage a document's layers?",
+    "choices": [
+     "Options Bar",
+     "Color Picker",
+     "Layers Panel",
+     "Menu Bar"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Review: Where do you view and manage a document's layers?",
+    "choices": [
+     "Options Bar",
+     "Color Picker",
+     "Layers Panel",
+     "Menu Bar"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which item can be placed on its own layer?",
+    "choices": [
+     "Only the background color",
+     "Only a JPEG file",
+     "Only a keyboard shortcut",
+     "An image, text, or shape"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "True or False: A layer can contain an image, text, shape, or other element.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? A layer can contain an image, text, shape, or other element.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Which item can be placed on its own layer?",
+    "choices": [
+     "Only the background color",
+     "Only a JPEG file",
+     "Only a keyboard shortcut",
+     "An image, text, or shape"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Review: Which item can be placed on its own layer?",
+    "choices": [
+     "Only the background color",
+     "Only a JPEG file",
+     "Only a keyboard shortcut",
+     "An image, text, or shape"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does the stacking order of layers influence?",
+    "choices": [
+     "Which elements appear in front of others",
+     "The computer's sound volume",
+     "The document's file name",
+     "The keyboard language"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "True or False: The order of layers affects which elements appear in front.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? The order of layers affects which elements appear in front.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: What does the stacking order of layers influence?",
+    "choices": [
+     "Which elements appear in front of others",
+     "The computer's sound volume",
+     "The document's file name",
+     "The keyboard language"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Review: What does the stacking order of layers influence?",
+    "choices": [
+     "Which elements appear in front of others",
+     "The computer's sound volume",
+     "The document's file name",
+     "The keyboard language"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why should you give layers meaningful names?",
+    "choices": [
+     "To increase image resolution",
+     "To identify their contents more easily",
+     "To change the color mode automatically",
+     "To export the file faster"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "True or False: Renaming layers makes a project easier to organize.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Renaming layers makes a project easier to organize.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Why should you give layers meaningful names?",
+    "choices": [
+     "To increase image resolution",
+     "To identify their contents more easily",
+     "To change the color mode automatically",
+     "To export the file faster"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Review: Why should you give layers meaningful names?",
+    "choices": [
+     "To increase image resolution",
+     "To identify their contents more easily",
+     "To change the color mode automatically",
+     "To export the file faster"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does clicking the eye icon beside a layer commonly do?",
+    "choices": [
+     "Deletes the layer",
+     "Locks the document",
+     "Shows or hides the layer",
+     "Changes the font"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "True or False: The eye icon controls layer visibility.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? The eye icon controls layer visibility.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: What does clicking the eye icon beside a layer commonly do?",
+    "choices": [
+     "Deletes the layer",
+     "Locks the document",
+     "Shows or hides the layer",
+     "Changes the font"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Review: What does clicking the eye icon beside a layer commonly do?",
+    "choices": [
+     "Deletes the layer",
+     "Locks the document",
+     "Shows or hides the layer",
+     "Changes the font"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why might you lock a layer?",
+    "choices": [
+     "To crop the whole canvas",
+     "To merge all files",
+     "To change the document size",
+     "To prevent accidental editing"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "True or False: Locking a layer helps prevent accidental changes.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Locking a layer helps prevent accidental changes.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Why might you lock a layer?",
+    "choices": [
+     "To crop the whole canvas",
+     "To merge all files",
+     "To change the document size",
+     "To prevent accidental editing"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Review: Why might you lock a layer?",
+    "choices": [
+     "To crop the whole canvas",
+     "To merge all files",
+     "To change the document size",
+     "To prevent accidental editing"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does layer opacity control?",
+    "choices": [
+     "The transparency of a layer",
+     "The number of pixels in the image",
+     "The name of the layer",
+     "The document's aspect ratio"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "True or False: Opacity controls how transparent or opaque a layer appears.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Opacity controls how transparent or opaque a layer appears.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: What does layer opacity control?",
+    "choices": [
+     "The transparency of a layer",
+     "The number of pixels in the image",
+     "The name of the layer",
+     "The document's aspect ratio"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Review: What does layer opacity control?",
+    "choices": [
+     "The transparency of a layer",
+     "The number of pixels in the image",
+     "The name of the layer",
+     "The document's aspect ratio"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why might you duplicate a layer before editing?",
+    "choices": [
+     "To remove the original file",
+     "To keep a separate copy for safer editing",
+     "To close the document",
+     "To change the workspace"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "True or False: A duplicate layer creates a copy of the selected layer.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? A duplicate layer creates a copy of the selected layer.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Why might you duplicate a layer before editing?",
+    "choices": [
+     "To remove the original file",
+     "To keep a separate copy for safer editing",
+     "To close the document",
+     "To change the workspace"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Review: Why might you duplicate a layer before editing?",
+    "choices": [
+     "To remove the original file",
+     "To keep a separate copy for safer editing",
+     "To close the document",
+     "To change the workspace"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which file format is best for keeping an editable Photoshop project?",
+    "choices": [
+     "TXT",
+     "MP3",
+     "PSD",
+     "CSV"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "True or False: PSD is commonly used to preserve editable Photoshop layers.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? PSD is commonly used to preserve editable Photoshop layers.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Which file format is best for keeping an editable Photoshop project?",
+    "choices": [
+     "TXT",
+     "MP3",
+     "PSD",
+     "CSV"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Review: Which file format is best for keeping an editable Photoshop project?",
+    "choices": [
+     "TXT",
+     "MP3",
+     "PSD",
+     "CSV"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "title": "Working with Text and Typography",
+  "description": "Text is an important part of many designs. Photoshop's Type Tools allow you to add titles, labels, captions, and other written information. Typography refers to the way text is arranged and presented, including font choice, size, spacing, alignment, and readability.",
+  "objectives": [
+   "Add editable text using the Type Tool.",
+   "Change font family, size, color, and alignment.",
+   "Explain basic typography principles.",
+   "Organize and edit text layers."
+  ],
+  "lessons": [
+   [
+    "The Type Tool",
+    "Select the Horizontal Type Tool and click in the document to create point text, or drag to create a text box for paragraph text. Type your words, then use the Options Bar or Character and Paragraph panels to adjust formatting. Confirm the text edit using the checkmark or the appropriate commit command."
+   ],
+   [
+    "Font family and style",
+    "A font family defines the design of the letters. Font styles may include regular, bold, italic, or other weights. Choose a font that fits the purpose of the design and remains easy to read."
+   ],
+   [
+    "Font size and color",
+    "Font size controls how large the text appears. Text color should contrast with its background. For example, dark text is often easier to read on a light background, while light text may work on a dark background."
+   ],
+   [
+    "Alignment and spacing",
+    "Alignment controls whether text is arranged to the left, center, right, or another available setting. Line spacing (leading) controls the distance between lines. Letter spacing (tracking) changes the space between characters. Use spacing to make text comfortable to read."
+   ],
+   [
+    "Typography principles",
+    "Use a clear visual hierarchy: make the main title noticeable, supporting headings smaller, and body text readable. Avoid using too many font styles in one design. Keep important text away from the edges and check spelling before exporting."
+   ],
+   [
+    "Editing text layers",
+    "Text remains editable when kept as a Type layer. Select the Type layer and use the Type Tool to change the wording or formatting. Avoid rasterizing text unless necessary, because rasterized text is no longer editable as text."
+   ]
+  ],
+  "activity": "Create a simple event announcement. Add an event title, date, location, and a short supporting sentence. Use no more than two font families, establish a clear title hierarchy, choose readable colors, and keep the text aligned. Save as Typography_Practice.psd.\n",
+  "tip": "Work slowly and test the feature on a practice document. If you are unsure about a result, undo the action or return to the original copy. Save your project regularly.",
+  "quiz": [
+   {
+    "q": "Which tool is used to add words to a design?",
+    "choices": [
+     "Crop Tool",
+     "Move Tool",
+     "Brush Tool",
+     "Type Tool"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "True or False: The Type Tool adds text to a Photoshop document.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? The Type Tool adds text to a Photoshop document.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Which tool is used to add words to a design?",
+    "choices": [
+     "Crop Tool",
+     "Move Tool",
+     "Brush Tool",
+     "Type Tool"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Review: Which tool is used to add words to a design?",
+    "choices": [
+     "Crop Tool",
+     "Move Tool",
+     "Brush Tool",
+     "Type Tool"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "When you add text with the Type Tool, what kind of layer is created?",
+    "choices": [
+     "Text layer",
+     "Background-only layer",
+     "History layer",
+     "Crop layer"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "True or False: Text is placed on a text layer.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Text is placed on a text layer.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: When you add text with the Type Tool, what kind of layer is created?",
+    "choices": [
+     "Text layer",
+     "Background-only layer",
+     "History layer",
+     "Crop layer"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Review: When you add text with the Type Tool, what kind of layer is created?",
+    "choices": [
+     "Text layer",
+     "Background-only layer",
+     "History layer",
+     "Crop layer"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does font family identify?",
+    "choices": [
+     "The text's position",
+     "The design or style of the typeface",
+     "The image's resolution",
+     "The layer's opacity"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "True or False: Font family refers to the design of the typeface.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Font family refers to the design of the typeface.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: What does font family identify?",
+    "choices": [
+     "The text's position",
+     "The design or style of the typeface",
+     "The image's resolution",
+     "The layer's opacity"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Review: What does font family identify?",
+    "choices": [
+     "The text's position",
+     "The design or style of the typeface",
+     "The image's resolution",
+     "The layer's opacity"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which setting changes how large or small text looks?",
+    "choices": [
+     "Layer visibility",
+     "Crop ratio",
+     "Font size",
+     "Canvas rotation"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "True or False: Font size controls how large the text appears.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Font size controls how large the text appears.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Which setting changes how large or small text looks?",
+    "choices": [
+     "Layer visibility",
+     "Crop ratio",
+     "Font size",
+     "Canvas rotation"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Review: Which setting changes how large or small text looks?",
+    "choices": [
+     "Layer visibility",
+     "Crop ratio",
+     "Font size",
+     "Canvas rotation"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does text alignment affect?",
+    "choices": [
+     "The photo's brightness",
+     "The layer's file format",
+     "The brush hardness",
+     "How text is positioned in relation to its text area"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "True or False: Alignment controls how text lines are positioned.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Alignment controls how text lines are positioned.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: What does text alignment affect?",
+    "choices": [
+     "The photo's brightness",
+     "The layer's file format",
+     "The brush hardness",
+     "How text is positioned in relation to its text area"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Review: What does text alignment affect?",
+    "choices": [
+     "The photo's brightness",
+     "The layer's file format",
+     "The brush hardness",
+     "How text is positioned in relation to its text area"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is typography concerned with?",
+    "choices": [
+     "The arrangement and appearance of text",
+     "The number of photos in a folder",
+     "The computer's memory",
+     "The size of the canvas only"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "True or False: Typography is the arrangement and appearance of text.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Typography is the arrangement and appearance of text.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: What is typography concerned with?",
+    "choices": [
+     "The arrangement and appearance of text",
+     "The number of photos in a folder",
+     "The computer's memory",
+     "The size of the canvas only"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Review: What is typography concerned with?",
+    "choices": [
+     "The arrangement and appearance of text",
+     "The number of photos in a folder",
+     "The computer's memory",
+     "The size of the canvas only"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why is visual hierarchy important in a poster?",
+    "choices": [
+     "It hides supporting details",
+     "It guides the viewer to the most important information",
+     "It makes every word the same size",
+     "It removes the need for contrast"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "True or False: Visual hierarchy helps readers notice the most important text first.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Visual hierarchy helps readers notice the most important text first.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Why is visual hierarchy important in a poster?",
+    "choices": [
+     "It hides supporting details",
+     "It guides the viewer to the most important information",
+     "It makes every word the same size",
+     "It removes the need for contrast"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Review: Why is visual hierarchy important in a poster?",
+    "choices": [
+     "It hides supporting details",
+     "It guides the viewer to the most important information",
+     "It makes every word the same size",
+     "It removes the need for contrast"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What helps text remain readable against its background?",
+    "choices": [
+     "Using identical colors",
+     "Making all text extremely small",
+     "Sufficient contrast",
+     "Removing all spacing"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "True or False: Contrast between text and background improves readability.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Contrast between text and background improves readability.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: What helps text remain readable against its background?",
+    "choices": [
+     "Using identical colors",
+     "Making all text extremely small",
+     "Sufficient contrast",
+     "Removing all spacing"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Review: What helps text remain readable against its background?",
+    "choices": [
+     "Using identical colors",
+     "Making all text extremely small",
+     "Sufficient contrast",
+     "Removing all spacing"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is a good typography practice for a simple design?",
+    "choices": [
+     "Use a different font for every word",
+     "Use only decorative fonts",
+     "Make every line bold",
+     "Use a small, consistent set of fonts"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "True or False: A limited number of fonts can make a design more consistent.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? A limited number of fonts can make a design more consistent.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: What is a good typography practice for a simple design?",
+    "choices": [
+     "Use a different font for every word",
+     "Use only decorative fonts",
+     "Make every line bold",
+     "Use a small, consistent set of fonts"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Review: What is a good typography practice for a simple design?",
+    "choices": [
+     "Use a different font for every word",
+     "Use only decorative fonts",
+     "Make every line bold",
+     "Use a small, consistent set of fonts"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What should you do before sharing a finished design?",
+    "choices": [
+     "Proofread the text",
+     "Hide all text layers",
+     "Rasterize everything immediately",
+     "Delete the editable file"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "True or False: Text should be checked for spelling before exporting.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Text should be checked for spelling before exporting.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: What should you do before sharing a finished design?",
+    "choices": [
+     "Proofread the text",
+     "Hide all text layers",
+     "Rasterize everything immediately",
+     "Delete the editable file"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Review: What should you do before sharing a finished design?",
+    "choices": [
+     "Proofread the text",
+     "Hide all text layers",
+     "Rasterize everything immediately",
+     "Delete the editable file"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "title": "Using Brush, Eraser, and Retouching Tools",
+  "description": "Painting and retouching tools help users add visual details and improve photographs. The Brush Tool applies color or paint, the Eraser Tool removes pixels from a layer, and retouching tools can correct or modify selected areas. These tools should be used carefully to preserve important image details.",
+  "objectives": [
+   "Use basic Brush Tool settings.",
+   "Explain the difference between erasing and masking.",
+   "Identify common retouching tools.",
+   "Apply a simple, careful correction to a practice image."
+  ],
+  "lessons": [
+   [
+    "The Brush Tool",
+    "The Brush Tool paints on a selected layer using the foreground color. Its options commonly include size, hardness, opacity, flow, and brush tip. A soft brush creates feathered edges, while a hard brush creates sharper edges. Create a new blank layer for practice painting when appropriate."
+   ],
+   [
+    "Brush size, hardness, and opacity",
+    "Size controls the width of the brush. Hardness controls how soft or sharp the brush edge is. Opacity controls the transparency of the paint. Lower opacity creates a more transparent stroke, allowing gradual build-up."
+   ],
+   [
+    "The Eraser Tool",
+    "The Eraser Tool removes pixels from the selected layer. On a normal pixel layer, erased pixels may be permanently removed from that layer. Use a duplicate layer or a layer mask when you want a safer, reversible way to hide parts of an image."
+   ],
+   [
+    "Retouching tools",
+    "The Spot Healing Brush can help remove small blemishes or unwanted spots by blending nearby image information. The Healing Brush uses a sampled area to repair another area. The Clone Stamp copies pixels from one area to another. The Red Eye Tool can correct red-eye in photographs. Results depend on image quality and careful sampling."
+   ],
+   [
+    "Retouching responsibly",
+    "Work on a duplicate layer or an appropriate blank layer when possible. Zoom in to inspect details, use a brush size that matches the correction, and avoid repeating strokes too many times. Compare the result with the original so the image still looks natural."
+   ],
+   [
+    "Layer masks as an alternative",
+    "A layer mask hides or reveals parts of a layer without deleting the original pixels. Painting black on a mask hides the corresponding area; painting white reveals it. Gray can create partial transparency. This is often safer than erasing."
+   ]
+  ],
+  "activity": "Open a portrait or practice photograph. Duplicate the original layer. Use the Spot Healing Brush to correct one small temporary blemish or spot. On a separate blank layer, practice brush strokes with different sizes and opacities. Compare your edited image with the original and save as Retouching_Practice.psd.\n",
+  "tip": "Work slowly and test the feature on a practice document. If you are unsure about a result, undo the action or return to the original copy. Save your project regularly.",
+  "quiz": [
+   {
+    "q": "What is the Brush Tool commonly used for?",
+    "choices": [
+     "Cropping a photo",
+     "Painting color or marks",
+     "Adding a text paragraph",
+     "Changing the aspect ratio"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "True or False: The Brush Tool paints color or marks on a layer.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? The Brush Tool paints color or marks on a layer.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: What is the Brush Tool commonly used for?",
+    "choices": [
+     "Cropping a photo",
+     "Painting color or marks",
+     "Adding a text paragraph",
+     "Changing the aspect ratio"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Review: What is the Brush Tool commonly used for?",
+    "choices": [
+     "Cropping a photo",
+     "Painting color or marks",
+     "Adding a text paragraph",
+     "Changing the aspect ratio"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which setting changes how wide a brush stroke is?",
+    "choices": [
+     "Layer name",
+     "Font family",
+     "Brush size",
+     "Crop ratio"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "True or False: Brush size controls the diameter of the brush tip.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Brush size controls the diameter of the brush tip.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Which setting changes how wide a brush stroke is?",
+    "choices": [
+     "Layer name",
+     "Font family",
+     "Brush size",
+     "Crop ratio"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Review: Which setting changes how wide a brush stroke is?",
+    "choices": [
+     "Layer name",
+     "Font family",
+     "Brush size",
+     "Crop ratio"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does brush hardness control?",
+    "choices": [
+     "The document title",
+     "The image file format",
+     "The number of layers",
+     "How soft or sharp the brush edge appears"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "True or False: Brush hardness affects the softness of the brush edge.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Brush hardness affects the softness of the brush edge.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: What does brush hardness control?",
+    "choices": [
+     "The document title",
+     "The image file format",
+     "The number of layers",
+     "How soft or sharp the brush edge appears"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Review: What does brush hardness control?",
+    "choices": [
+     "The document title",
+     "The image file format",
+     "The number of layers",
+     "How soft or sharp the brush edge appears"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which color swatch is commonly used when painting with the Brush Tool?",
+    "choices": [
+     "Foreground color",
+     "Background color only",
+     "Canvas color",
+     "History color"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "True or False: The foreground color is commonly used by painting tools.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? The foreground color is commonly used by painting tools.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Which color swatch is commonly used when painting with the Brush Tool?",
+    "choices": [
+     "Foreground color",
+     "Background color only",
+     "Canvas color",
+     "History color"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Review: Which color swatch is commonly used when painting with the Brush Tool?",
+    "choices": [
+     "Foreground color",
+     "Background color only",
+     "Canvas color",
+     "History color"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the Eraser Tool do?",
+    "choices": [
+     "Adds a text layer",
+     "Removes pixels from a layer",
+     "Changes the font size",
+     "Creates a selection"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "True or False: The Eraser Tool removes pixels from a layer.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? The Eraser Tool removes pixels from a layer.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: What does the Eraser Tool do?",
+    "choices": [
+     "Adds a text layer",
+     "Removes pixels from a layer",
+     "Changes the font size",
+     "Creates a selection"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Review: What does the Eraser Tool do?",
+    "choices": [
+     "Adds a text layer",
+     "Removes pixels from a layer",
+     "Changes the font size",
+     "Creates a selection"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the purpose of retouching tools?",
+    "choices": [
+     "To create spreadsheets",
+     "To manage folders",
+     "To correct or improve image areas",
+     "To write code"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "True or False: Retouching tools help correct or improve parts of an image.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Retouching tools help correct or improve parts of an image.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: What is the purpose of retouching tools?",
+    "choices": [
+     "To create spreadsheets",
+     "To manage folders",
+     "To correct or improve image areas",
+     "To write code"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Review: What is the purpose of retouching tools?",
+    "choices": [
+     "To create spreadsheets",
+     "To manage folders",
+     "To correct or improve image areas",
+     "To write code"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which tool is commonly used to correct small spots or blemishes?",
+    "choices": [
+     "Move Tool",
+     "Type Tool",
+     "Crop Tool",
+     "Spot Healing Brush"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "True or False: The Spot Healing Brush can help remove small blemishes.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? The Spot Healing Brush can help remove small blemishes.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Which tool is commonly used to correct small spots or blemishes?",
+    "choices": [
+     "Move Tool",
+     "Type Tool",
+     "Crop Tool",
+     "Spot Healing Brush"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Review: Which tool is commonly used to correct small spots or blemishes?",
+    "choices": [
+     "Move Tool",
+     "Type Tool",
+     "Crop Tool",
+     "Spot Healing Brush"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why should you zoom in when retouching a small area?",
+    "choices": [
+     "To see details more clearly",
+     "To make the file automatically smaller",
+     "To hide the Layers Panel",
+     "To change the document format"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "True or False: Zooming in helps when editing small details.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Zooming in helps when editing small details.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Why should you zoom in when retouching a small area?",
+    "choices": [
+     "To see details more clearly",
+     "To make the file automatically smaller",
+     "To hide the Layers Panel",
+     "To change the document format"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Review: Why should you zoom in when retouching a small area?",
+    "choices": [
+     "To see details more clearly",
+     "To make the file automatically smaller",
+     "To hide the Layers Panel",
+     "To change the document format"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a safer step before major retouching?",
+    "choices": [
+     "Delete the original",
+     "Duplicate the layer",
+     "Flatten the image",
+     "Close Photoshop"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "True or False: A duplicate layer preserves a separate version before retouching.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? A duplicate layer preserves a separate version before retouching.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: What is a safer step before major retouching?",
+    "choices": [
+     "Delete the original",
+     "Duplicate the layer",
+     "Flatten the image",
+     "Close Photoshop"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Review: What is a safer step before major retouching?",
+    "choices": [
+     "Delete the original",
+     "Duplicate the layer",
+     "Flatten the image",
+     "Close Photoshop"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "If a brush stroke causes an unwanted result, which command can reverse it?",
+    "choices": [
+     "Export",
+     "Place Embedded",
+     "Undo",
+     "Save As"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "True or False: Undo can reverse a recent action.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Undo can reverse a recent action.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: If a brush stroke causes an unwanted result, which command can reverse it?",
+    "choices": [
+     "Export",
+     "Place Embedded",
+     "Undo",
+     "Save As"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Review: If a brush stroke causes an unwanted result, which command can reverse it?",
+    "choices": [
+     "Export",
+     "Place Embedded",
+     "Undo",
+     "Save As"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "title": "Creating and Editing Shapes",
+  "description": "Shape tools allow you to add clean geometric elements to a design. Shapes can be used for backgrounds, labels, buttons, frames, icons, and decorative details. Photoshop can create shape layers that remain editable and can be resized without the same quality loss associated with enlarging ordinary pixel artwork.",
+  "objectives": [
+   "Identify common Shape Tools.",
+   "Create rectangles, ellipses, lines, and custom shapes where available.",
+   "Change shape fill, stroke, and size.",
+   "Use shapes to support a simple layout."
+  ],
+  "lessons": [
+   [
+    "Common Shape Tools",
+    "The Rectangle Tool creates rectangles and squares. The Ellipse Tool creates circles and ovals. The Line Tool creates straight lines. The Polygon Tool creates polygonal shapes. The Custom Shape Tool provides preset shapes when available in the installed version."
+   ],
+   [
+    "Creating a shape",
+    "Choose a Shape Tool from the Toolbar. Set the tool mode to Shape if available, then choose fill and stroke settings. Click and drag in the document to create the shape. Hold Shift when appropriate to constrain proportions, such as creating a perfect square or circle."
+   ],
+   [
+    "Fill and stroke",
+    "Fill is the color or content inside a shape. Stroke is the outline around it. You can choose a solid color, gradient, or other available fill options depending on the tool and version. Adjust stroke color and width to make the outline visible."
+   ],
+   [
+    "Resizing and transforming",
+    "Select the shape layer and use the available transform controls to resize, rotate, or reposition it. Keep proportions in mind, especially when resizing circles, logos, or icons. Use alignment controls to position shapes neatly."
+   ],
+   [
+    "Using shapes in design",
+    "Shapes can create a colored panel behind text, a frame around a photograph, or a simple visual divider. Keep the number of decorative shapes controlled so they do not compete with the main message."
+   ]
+  ],
+  "activity": "Create a simple information card. Add a rectangle as a background panel, a circle or ellipse as a decorative element, and a line to separate sections. Add a short heading using the Type Tool. Change the fill and stroke, then arrange the elements neatly. Save as Shape_Design_Practice.psd.\n",
+  "tip": "Work slowly and test the feature on a practice document. If you are unsure about a result, undo the action or return to the original copy. Save your project regularly.",
+  "quiz": [
+   {
+    "q": "What are Shape Tools mainly used to create?",
+    "choices": [
+     "Audio tracks",
+     "Spreadsheet cells",
+     "Web browser tabs",
+     "Geometric design elements"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "True or False: Shape tools create geometric elements such as rectangles, ellipses, and polygons.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Shape tools create geometric elements such as rectangles, ellipses, and polygons.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: What are Shape Tools mainly used to create?",
+    "choices": [
+     "Audio tracks",
+     "Spreadsheet cells",
+     "Web browser tabs",
+     "Geometric design elements"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Review: What are Shape Tools mainly used to create?",
+    "choices": [
+     "Audio tracks",
+     "Spreadsheet cells",
+     "Web browser tabs",
+     "Geometric design elements"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which tool creates a rectangle?",
+    "choices": [
+     "Rectangle Tool",
+     "Elliptical Marquee Tool",
+     "Lasso Tool",
+     "Eraser Tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "True or False: The Rectangle Tool creates rectangular shapes.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? The Rectangle Tool creates rectangular shapes.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Which tool creates a rectangle?",
+    "choices": [
+     "Rectangle Tool",
+     "Elliptical Marquee Tool",
+     "Lasso Tool",
+     "Eraser Tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Review: Which tool creates a rectangle?",
+    "choices": [
+     "Rectangle Tool",
+     "Elliptical Marquee Tool",
+     "Lasso Tool",
+     "Eraser Tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which tool is suitable for drawing a circle or oval shape?",
+    "choices": [
+     "Polygon Tool",
+     "Ellipse Tool",
+     "Crop Tool",
+     "Type Tool"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "True or False: The Ellipse Tool creates circles and ovals.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? The Ellipse Tool creates circles and ovals.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Which tool is suitable for drawing a circle or oval shape?",
+    "choices": [
+     "Polygon Tool",
+     "Ellipse Tool",
+     "Crop Tool",
+     "Type Tool"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Review: Which tool is suitable for drawing a circle or oval shape?",
+    "choices": [
+     "Polygon Tool",
+     "Ellipse Tool",
+     "Crop Tool",
+     "Type Tool"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does Fill control in a shape?",
+    "choices": [
+     "The layer's position",
+     "The text alignment",
+     "The inside color of the shape",
+     "The document's resolution"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "True or False: A shape's fill is its inside color.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? A shape's fill is its inside color.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: What does Fill control in a shape?",
+    "choices": [
+     "The layer's position",
+     "The text alignment",
+     "The inside color of the shape",
+     "The document's resolution"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Review: What does Fill control in a shape?",
+    "choices": [
+     "The layer's position",
+     "The text alignment",
+     "The inside color of the shape",
+     "The document's resolution"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does Stroke control?",
+    "choices": [
+     "The image brightness",
+     "The canvas size",
+     "The font family",
+     "The outline of the shape"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "True or False: A shape's stroke is its outline.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? A shape's stroke is its outline.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: What does Stroke control?",
+    "choices": [
+     "The image brightness",
+     "The canvas size",
+     "The font family",
+     "The outline of the shape"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Review: What does Stroke control?",
+    "choices": [
+     "The image brightness",
+     "The canvas size",
+     "The font family",
+     "The outline of the shape"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is an advantage of keeping a shape on its own layer?",
+    "choices": [
+     "It can be moved or edited independently",
+     "It permanently changes every layer",
+     "It deletes the background",
+     "It prevents saving"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "True or False: Shape layers can be edited separately from other elements.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Shape layers can be edited separately from other elements.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: What is an advantage of keeping a shape on its own layer?",
+    "choices": [
+     "It can be moved or edited independently",
+     "It permanently changes every layer",
+     "It deletes the background",
+     "It prevents saving"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Review: What is an advantage of keeping a shape on its own layer?",
+    "choices": [
+     "It can be moved or edited independently",
+     "It permanently changes every layer",
+     "It deletes the background",
+     "It prevents saving"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which tool can move a shape after it has been created?",
+    "choices": [
+     "Brush Tool",
+     "Move Tool",
+     "Eraser Tool",
+     "Hand Tool"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "True or False: The Move Tool can reposition a shape layer.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? The Move Tool can reposition a shape layer.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Which tool can move a shape after it has been created?",
+    "choices": [
+     "Brush Tool",
+     "Move Tool",
+     "Eraser Tool",
+     "Hand Tool"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Review: Which tool can move a shape after it has been created?",
+    "choices": [
+     "Brush Tool",
+     "Move Tool",
+     "Eraser Tool",
+     "Hand Tool"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why should shapes be aligned carefully?",
+    "choices": [
+     "To increase file size",
+     "To make text unreadable",
+     "To create visual order and balance",
+     "To remove all colors"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "True or False: Aligning shapes helps create a neat layout.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Aligning shapes helps create a neat layout.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Why should shapes be aligned carefully?",
+    "choices": [
+     "To increase file size",
+     "To make text unreadable",
+     "To create visual order and balance",
+     "To remove all colors"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Review: Why should shapes be aligned carefully?",
+    "choices": [
+     "To increase file size",
+     "To make text unreadable",
+     "To create visual order and balance",
+     "To remove all colors"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which is a practical use of shapes in a poster?",
+    "choices": [
+     "To play a sound",
+     "To store passwords",
+     "To crop a photograph automatically",
+     "To create a colored panel behind text"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "True or False: Shapes can be used as backgrounds, buttons, frames, and decorations.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Shapes can be used as backgrounds, buttons, frames, and decorations.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Which is a practical use of shapes in a poster?",
+    "choices": [
+     "To play a sound",
+     "To store passwords",
+     "To crop a photograph automatically",
+     "To create a colored panel behind text"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Review: Which is a practical use of shapes in a poster?",
+    "choices": [
+     "To play a sound",
+     "To store passwords",
+     "To crop a photograph automatically",
+     "To create a colored panel behind text"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What should you avoid when adding shapes to a design?",
+    "choices": [
+     "Adding unnecessary shapes that distract from the message",
+     "Using a shape as a background panel",
+     "Keeping shapes aligned",
+     "Choosing colors that match"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "True or False: Too many decorative shapes can make a design crowded.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Too many decorative shapes can make a design crowded.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: What should you avoid when adding shapes to a design?",
+    "choices": [
+     "Adding unnecessary shapes that distract from the message",
+     "Using a shape as a background panel",
+     "Keeping shapes aligned",
+     "Choosing colors that match"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Review: What should you avoid when adding shapes to a design?",
+    "choices": [
+     "Adding unnecessary shapes that distract from the message",
+     "Using a shape as a background panel",
+     "Keeping shapes aligned",
+     "Choosing colors that match"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "title": "Basic Photo Editing and Image Enhancement",
+  "description": "Photo editing improves the appearance and clarity of an image. Basic enhancements may include cropping, correcting exposure, improving contrast, adjusting color, and sharpening details. The goal is to make the image clearer and more suitable for its intended purpose while keeping the result natural.",
+  "objectives": [
+   "Explain the purpose of basic photo enhancement.",
+   "Recognize brightness, contrast, exposure, and color adjustments.",
+   "Use adjustment features to improve a practice image.",
+   "Compare an edited image with its original."
+  ],
+  "lessons": [
+   [
+    "Evaluate the original image",
+    "Before editing, inspect the photograph. Ask whether it is too dark, too bright, dull, overly warm, or poorly framed. Identify the main subject and decide what improvement is needed. Avoid changing settings without a clear purpose."
+   ],
+   [
+    "Brightness and exposure",
+    "Brightness affects how light or dark an image appears overall. Exposure-related controls can help correct images that are too dark or too bright. Large changes may remove detail, so make small adjustments and inspect highlights and shadows."
+   ],
+   [
+    "Contrast",
+    "Contrast describes the difference between lighter and darker areas. Increasing contrast can make an image look stronger, while too much contrast may hide detail in shadows or highlights. Adjust gradually."
+   ],
+   [
+    "Color and saturation",
+    "Color adjustments can correct an unwanted color cast or change the overall appearance. Saturation controls the intensity of colors. Too much saturation can make colors look unnatural; reduce or increase it carefully."
+   ],
+   [
+    "Sharpening and detail",
+    "Sharpening can make edges and details appear clearer. Excessive sharpening may create halos or emphasize noise. Apply sharpening carefully and inspect the image at an appropriate zoom level."
+   ],
+   [
+    "Non-destructive editing",
+    "Adjustment layers and Smart Objects can help preserve the original image and make changes easier to revise. Keep an untouched original copy. Use before-and-after comparison to decide whether the edit genuinely improves the photograph."
+   ]
+  ],
+  "activity": "Choose a photograph that is slightly dark or dull. Duplicate the original layer. Use suitable adjustment options to improve brightness, contrast, and color. Make gradual changes and compare the result with the original. Save the editable project as Photo_Enhancement_Practice.psd.\n",
+  "tip": "Work slowly and test the feature on a practice document. If you are unsure about a result, undo the action or return to the original copy. Save your project regularly.",
+  "quiz": [
+   {
+    "q": "Why should you examine a photo before making adjustments?",
+    "choices": [
+     "To delete the file",
+     "To identify areas that may need improvement",
+     "To change the keyboard layout",
+     "To rename every panel"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "True or False: Inspecting an image before editing helps identify what needs improvement.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Inspecting an image before editing helps identify what needs improvement.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Why should you examine a photo before making adjustments?",
+    "choices": [
+     "To delete the file",
+     "To identify areas that may need improvement",
+     "To change the keyboard layout",
+     "To rename every panel"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Review: Why should you examine a photo before making adjustments?",
+    "choices": [
+     "To delete the file",
+     "To identify areas that may need improvement",
+     "To change the keyboard layout",
+     "To rename every panel"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does brightness control?",
+    "choices": [
+     "The number of layers",
+     "The font style",
+     "How light or dark the image appears",
+     "The crop boundary"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "True or False: Brightness affects how light or dark an image appears.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Brightness affects how light or dark an image appears.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: What does brightness control?",
+    "choices": [
+     "The number of layers",
+     "The font style",
+     "How light or dark the image appears",
+     "The crop boundary"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Review: What does brightness control?",
+    "choices": [
+     "The number of layers",
+     "The font style",
+     "How light or dark the image appears",
+     "The crop boundary"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does contrast describe in a photograph?",
+    "choices": [
+     "The file name",
+     "The image dimensions only",
+     "The number of colors",
+     "The difference between light and dark areas"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "True or False: Contrast describes the difference between lighter and darker areas.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Contrast describes the difference between lighter and darker areas.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: What does contrast describe in a photograph?",
+    "choices": [
+     "The file name",
+     "The image dimensions only",
+     "The number of colors",
+     "The difference between light and dark areas"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Review: What does contrast describe in a photograph?",
+    "choices": [
+     "The file name",
+     "The image dimensions only",
+     "The number of colors",
+     "The difference between light and dark areas"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which adjustment changes how intense colors appear?",
+    "choices": [
+     "Saturation",
+     "Crop",
+     "Opacity of text",
+     "Layer name"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "True or False: Saturation controls the intensity of colors.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Saturation controls the intensity of colors.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Which adjustment changes how intense colors appear?",
+    "choices": [
+     "Saturation",
+     "Crop",
+     "Opacity of text",
+     "Layer name"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Review: Which adjustment changes how intense colors appear?",
+    "choices": [
+     "Saturation",
+     "Crop",
+     "Opacity of text",
+     "Layer name"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What may happen if sharpening is applied too strongly?",
+    "choices": [
+     "The image becomes a PSD",
+     "The image may show halos or more visible noise",
+     "The crop ratio becomes 1:1",
+     "The text layer disappears"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "True or False: Excessive sharpening can create halos or emphasize noise.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Excessive sharpening can create halos or emphasize noise.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: What may happen if sharpening is applied too strongly?",
+    "choices": [
+     "The image becomes a PSD",
+     "The image may show halos or more visible noise",
+     "The crop ratio becomes 1:1",
+     "The text layer disappears"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Review: What may happen if sharpening is applied too strongly?",
+    "choices": [
+     "The image becomes a PSD",
+     "The image may show halos or more visible noise",
+     "The crop ratio becomes 1:1",
+     "The text layer disappears"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is a sensible approach when adjusting a photograph?",
+    "choices": [
+     "Make the strongest possible changes immediately",
+     "Apply every filter at maximum",
+     "Adjust gradually and inspect the result",
+     "Ignore the original image"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "True or False: Small gradual adjustments help avoid unnatural results.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Small gradual adjustments help avoid unnatural results.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: What is a sensible approach when adjusting a photograph?",
+    "choices": [
+     "Make the strongest possible changes immediately",
+     "Apply every filter at maximum",
+     "Adjust gradually and inspect the result",
+     "Ignore the original image"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Review: What is a sensible approach when adjusting a photograph?",
+    "choices": [
+     "Make the strongest possible changes immediately",
+     "Apply every filter at maximum",
+     "Adjust gradually and inspect the result",
+     "Ignore the original image"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which feature allows image adjustments without directly changing original pixels?",
+    "choices": [
+     "Flatten Image",
+     "Eraser Tool",
+     "Crop Tool",
+     "Adjustment Layer"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "True or False: Adjustment layers help keep edits reversible.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Adjustment layers help keep edits reversible.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Which feature allows image adjustments without directly changing original pixels?",
+    "choices": [
+     "Flatten Image",
+     "Eraser Tool",
+     "Crop Tool",
+     "Adjustment Layer"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Review: Which feature allows image adjustments without directly changing original pixels?",
+    "choices": [
+     "Flatten Image",
+     "Eraser Tool",
+     "Crop Tool",
+     "Adjustment Layer"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why might you convert an image layer to a Smart Object?",
+    "choices": [
+     "To preserve content for more flexible, non-destructive editing",
+     "To remove all image details",
+     "To turn it into a text layer",
+     "To automatically correct spelling"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "True or False: A Smart Object can help preserve source content for flexible editing.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? A Smart Object can help preserve source content for flexible editing.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Why might you convert an image layer to a Smart Object?",
+    "choices": [
+     "To preserve content for more flexible, non-destructive editing",
+     "To remove all image details",
+     "To turn it into a text layer",
+     "To automatically correct spelling"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Review: Why might you convert an image layer to a Smart Object?",
+    "choices": [
+     "To preserve content for more flexible, non-destructive editing",
+     "To remove all image details",
+     "To turn it into a text layer",
+     "To automatically correct spelling"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the purpose of comparing before and after versions?",
+    "choices": [
+     "To change the document name",
+     "To decide whether the edit genuinely improves the image",
+     "To hide the original",
+     "To remove all adjustment layers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "True or False: Before-and-after comparison helps judge whether an edit improved the photo.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Before-and-after comparison helps judge whether an edit improved the photo.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: What is the purpose of comparing before and after versions?",
+    "choices": [
+     "To change the document name",
+     "To decide whether the edit genuinely improves the image",
+     "To hide the original",
+     "To remove all adjustment layers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Review: What is the purpose of comparing before and after versions?",
+    "choices": [
+     "To change the document name",
+     "To decide whether the edit genuinely improves the image",
+     "To hide the original",
+     "To remove all adjustment layers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What should you keep before making major photo edits?",
+    "choices": [
+     "Only a flattened JPEG",
+     "A screenshot of the toolbar",
+     "An untouched original copy",
+     "A blank document"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "True or False: Keeping an untouched original copy is a useful safety practice.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Keeping an untouched original copy is a useful safety practice.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: What should you keep before making major photo edits?",
+    "choices": [
+     "Only a flattened JPEG",
+     "A screenshot of the toolbar",
+     "An untouched original copy",
+     "A blank document"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Review: What should you keep before making major photo edits?",
+    "choices": [
+     "Only a flattened JPEG",
+     "A screenshot of the toolbar",
+     "An untouched original copy",
+     "A blank document"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "title": "Applying Colors and Adjustments",
+  "description": "Color plays an important role in communicating a message and creating visual balance. Photoshop provides color controls and adjustment features that help users choose colors, correct images, and create a consistent design. This module introduces color selection and common adjustment options.",
+  "objectives": [
+   "Identify the foreground and background colors.",
+   "Choose and apply colors to text, shapes, and brush strokes.",
+   "Explain basic color relationships and contrast.",
+   "Recognize common image adjustment options."
+  ],
+  "lessons": [
+   [
+    "Foreground and background colors",
+    "Photoshop displays foreground and background color swatches near the bottom of the Toolbar. The foreground color is commonly used by painting and shape tools, while the background color may be used by certain operations or when creating backgrounds. Click a swatch to open the color picker and choose a color."
+   ],
+   [
+    "Choosing colors",
+    "Colors can be selected using the Color Picker, Color panel, or other available controls. You may choose a color visually or enter a value such as a hexadecimal color code when supported. Use a limited palette so the design looks consistent."
+   ],
+   [
+    "Basic color relationships",
+    "Complementary colors are opposite each other on a color wheel and can create strong contrast. Analogous colors sit near one another and often create a harmonious appearance. A monochromatic palette uses variations of one hue. These are useful starting points, not strict rules."
+   ],
+   [
+    "Contrast and readability",
+    "Text and important objects should stand out from their background. Check that the contrast is strong enough to read comfortably. Avoid placing similar colors next to each other when the edges or text need to be clear."
+   ],
+   [
+    "Adjustment features",
+    "Common adjustments include Brightness/Contrast, Levels, Curves, Hue/Saturation, Color Balance, and Black & White. Each changes a different aspect of an image. Use adjustment layers where possible so the original pixels remain unchanged."
+   ],
+   [
+    "Consistency in a design",
+    "Choose a main color, supporting colors, and an accent color. Apply them consistently to headings, shapes, and other elements. Too many unrelated colors can make a design confusing."
+   ]
+  ],
+  "activity": "Create a small color palette with one main color, two supporting colors, and one accent color. Apply the palette to a simple design containing a heading, a shape, and a background. Test whether the text is readable. Save as Color_and_Adjustments_Practice.psd.\n",
+  "tip": "Work slowly and test the feature on a practice document. If you are unsure about a result, undo the action or return to the original copy. Save your project regularly.",
+  "quiz": [
+   {
+    "q": "Where are the foreground and background color swatches commonly found?",
+    "choices": [
+     "Inside the Document Window",
+     "At the top of the Menu Bar",
+     "Inside the History Panel",
+     "Near the bottom of the Toolbar"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "True or False: The foreground and background color swatches appear near the bottom of the Toolbar.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? The foreground and background color swatches appear near the bottom of the Toolbar.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Where are the foreground and background color swatches commonly found?",
+    "choices": [
+     "Inside the Document Window",
+     "At the top of the Menu Bar",
+     "Inside the History Panel",
+     "Near the bottom of the Toolbar"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Review: Where are the foreground and background color swatches commonly found?",
+    "choices": [
+     "Inside the Document Window",
+     "At the top of the Menu Bar",
+     "Inside the History Panel",
+     "Near the bottom of the Toolbar"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which color is commonly applied by the Brush Tool?",
+    "choices": [
+     "Foreground color",
+     "Background color only",
+     "History color",
+     "Canvas border color"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "True or False: The foreground color is commonly used by painting and shape tools.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? The foreground color is commonly used by painting and shape tools.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Which color is commonly applied by the Brush Tool?",
+    "choices": [
+     "Foreground color",
+     "Background color only",
+     "History color",
+     "Canvas border color"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Review: Which color is commonly applied by the Brush Tool?",
+    "choices": [
+     "Foreground color",
+     "Background color only",
+     "History color",
+     "Canvas border color"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which Photoshop feature can be used to choose a specific color?",
+    "choices": [
+     "Crop Boundary",
+     "Color Picker",
+     "History Panel",
+     "Move Tool"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "True or False: The Color Picker allows users to choose a color.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? The Color Picker allows users to choose a color.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Which Photoshop feature can be used to choose a specific color?",
+    "choices": [
+     "Crop Boundary",
+     "Color Picker",
+     "History Panel",
+     "Move Tool"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Review: Which Photoshop feature can be used to choose a specific color?",
+    "choices": [
+     "Crop Boundary",
+     "Color Picker",
+     "History Panel",
+     "Move Tool"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What can a hexadecimal code represent in a color field?",
+    "choices": [
+     "A layer name",
+     "A font size",
+     "A specific color value",
+     "A crop preset"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "True or False: A hexadecimal color code can specify a color value.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? A hexadecimal color code can specify a color value.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: What can a hexadecimal code represent in a color field?",
+    "choices": [
+     "A layer name",
+     "A font size",
+     "A specific color value",
+     "A crop preset"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Review: What can a hexadecimal code represent in a color field?",
+    "choices": [
+     "A layer name",
+     "A font size",
+     "A specific color value",
+     "A crop preset"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What are complementary colors?",
+    "choices": [
+     "Colors next to each other",
+     "Different shades of gray",
+     "Colors with identical values",
+     "Colors opposite each other on the color wheel"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "True or False: Complementary colors are opposite each other on the color wheel.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Complementary colors are opposite each other on the color wheel.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: What are complementary colors?",
+    "choices": [
+     "Colors next to each other",
+     "Different shades of gray",
+     "Colors with identical values",
+     "Colors opposite each other on the color wheel"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Review: What are complementary colors?",
+    "choices": [
+     "Colors next to each other",
+     "Different shades of gray",
+     "Colors with identical values",
+     "Colors opposite each other on the color wheel"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which color relationship uses colors located near one another on the color wheel?",
+    "choices": [
+     "Analogous",
+     "Complementary",
+     "Monochromatic only",
+     "Random"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "True or False: Analogous colors sit near one another on the color wheel.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Analogous colors sit near one another on the color wheel.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Which color relationship uses colors located near one another on the color wheel?",
+    "choices": [
+     "Analogous",
+     "Complementary",
+     "Monochromatic only",
+     "Random"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Review: Which color relationship uses colors located near one another on the color wheel?",
+    "choices": [
+     "Analogous",
+     "Complementary",
+     "Monochromatic only",
+     "Random"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a monochromatic color palette?",
+    "choices": [
+     "A palette with every color available",
+     "A palette based on variations of one color",
+     "A palette using only complementary pairs",
+     "A palette with no color"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "True or False: A monochromatic palette uses variations of one color.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? A monochromatic palette uses variations of one color.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: What is a monochromatic color palette?",
+    "choices": [
+     "A palette with every color available",
+     "A palette based on variations of one color",
+     "A palette using only complementary pairs",
+     "A palette with no color"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Review: What is a monochromatic color palette?",
+    "choices": [
+     "A palette with every color available",
+     "A palette based on variations of one color",
+     "A palette using only complementary pairs",
+     "A palette with no color"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why is contrast important in a design?",
+    "choices": [
+     "It increases the number of layers",
+     "It changes the file extension",
+     "It improves visibility and readability",
+     "It automatically exports the image"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "True or False: Contrast helps text and important objects stand out.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Contrast helps text and important objects stand out.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Why is contrast important in a design?",
+    "choices": [
+     "It increases the number of layers",
+     "It changes the file extension",
+     "It improves visibility and readability",
+     "It automatically exports the image"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Review: Why is contrast important in a design?",
+    "choices": [
+     "It increases the number of layers",
+     "It changes the file extension",
+     "It improves visibility and readability",
+     "It automatically exports the image"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which pair contains Photoshop adjustment options?",
+    "choices": [
+     "Move and Crop",
+     "Lasso and Marquee",
+     "Brush and Eraser",
+     "Levels and Hue/Saturation"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "True or False: Common adjustments include Brightness/Contrast, Levels, Curves, and Hue/Saturation.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Common adjustments include Brightness/Contrast, Levels, Curves, and Hue/Saturation.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Which pair contains Photoshop adjustment options?",
+    "choices": [
+     "Move and Crop",
+     "Lasso and Marquee",
+     "Brush and Eraser",
+     "Levels and Hue/Saturation"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Review: Which pair contains Photoshop adjustment options?",
+    "choices": [
+     "Move and Crop",
+     "Lasso and Marquee",
+     "Brush and Eraser",
+     "Levels and Hue/Saturation"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why should a design use a limited set of related colors?",
+    "choices": [
+     "To create a consistent and organized appearance",
+     "To make every element compete for attention",
+     "To reduce text readability",
+     "To remove visual hierarchy"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "True or False: A limited palette helps keep a design consistent.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? A limited palette helps keep a design consistent.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Why should a design use a limited set of related colors?",
+    "choices": [
+     "To create a consistent and organized appearance",
+     "To make every element compete for attention",
+     "To reduce text readability",
+     "To remove visual hierarchy"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Review: Why should a design use a limited set of related colors?",
+    "choices": [
+     "To create a consistent and organized appearance",
+     "To make every element compete for attention",
+     "To reduce text readability",
+     "To remove visual hierarchy"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "title": "Creating Your First Photoshop Design",
+  "description": "This final module brings together the skills introduced in the previous lessons. You will plan and create a simple design using images, text, shapes, layers, selections, and basic adjustments. The goal is to practice a complete beginner-level workflow, from creating a document to saving and exporting the finished design.",
+  "objectives": [
+   "Plan a simple design for a specific purpose.",
+   "Create a document with suitable dimensions.",
+   "Combine images, text, shapes, and layers.",
+   "Apply basic editing and design principles.",
+   "Save an editable PSD file and export a shareable image."
+  ],
+  "lessons": [
+   [
+    "Step 1: Plan the design",
+    "Choose a purpose, such as a school event poster, announcement, product graphic, or social media post. Identify the audience and the main message. List the text and images needed before starting."
+   ],
+   [
+    "Step 2: Create the document",
+    "Choose File > New and enter dimensions suitable for the intended output. Select an appropriate orientation and resolution. For screen-based graphics, dimensions are commonly planned in pixels. Follow your instructor's or project's requirements for print settings."
+   ],
+   [
+    "Step 3: Add and arrange images",
+    "Use File > Place Embedded or another suitable method to add an image. Position it with the Move Tool. Use selection tools or masks if you need to isolate a subject. Keep the main subject clear and avoid stretching images out of proportion."
+   ],
+   [
+    "Step 4: Build the layout with layers and shapes",
+    "Create separate layers for the background, photographs, shapes, and text. Use shape layers for panels, frames, and decorative elements. Rename layers so the project remains organized."
+   ],
+   [
+    "Step 5: Add and format text",
+    "Use the Type Tool to add a clear title and supporting information. Establish a hierarchy: the most important message should be easiest to notice. Check spelling, alignment, font size, and color contrast."
+   ],
+   [
+    "Step 6: Apply finishing adjustments",
+    "Make small changes to brightness, contrast, and color if needed. Check spacing and alignment. Remove unnecessary decorations and make sure every element supports the message."
+   ],
+   [
+    "Step 7: Review and export",
+    "Inspect the design at full size and at a smaller view. Check spelling, edges, image quality, and readability. Save the editable project as PSD. Export a JPEG or PNG copy according to the intended use."
+   ],
+   [
+    "Suggested submission checklist",
+    "☐ PSD working file with editable layers.\n☐ PNG or JPEG exported copy.\n☐ Clear and readable text with correct spelling.\n☐ Appropriate image placement and cropping.\n☐ Consistent colors and balanced layout.\n☐ Organized and clearly named layers.\nOverall Reminder\nThe purpose of this guide is to help you become familiar with selected Photoshop tools and features. Confidence develops through practice. Explore the interface, experiment with the tools, save your work, and ask for guidance whenever a feature is unclear."
+   ]
+  ],
+  "activity": "Create a one-page school event poster or announcement. Include an event title, date, venue, a main photograph or illustration, and supporting details. Use at least three separate layers, one shape, and two text elements. Apply a consistent color palette. Save the editable file as My_First_Photoshop_Design.psd and export a PNG or JPEG copy.\n",
+  "tip": "Work slowly and test the feature on a practice document. If you are unsure about a result, undo the action or return to the original copy. Save your project regularly.",
+  "quiz": [
+   {
+    "q": "Why should you plan a design before opening Photoshop?",
+    "choices": [
+     "To avoid using layers",
+     "To clarify the purpose, audience, and message",
+     "To make the file larger",
+     "To remove the need for review"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "True or False: Planning identifies the purpose, audience, and main message.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Planning identifies the purpose, audience, and main message.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Why should you plan a design before opening Photoshop?",
+    "choices": [
+     "To avoid using layers",
+     "To clarify the purpose, audience, and message",
+     "To make the file larger",
+     "To remove the need for review"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Review: Why should you plan a design before opening Photoshop?",
+    "choices": [
+     "To avoid using layers",
+     "To clarify the purpose, audience, and message",
+     "To make the file larger",
+     "To remove the need for review"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What should guide your choice of document dimensions?",
+    "choices": [
+     "The number of panels open",
+     "The color of the Toolbar",
+     "The intended use of the design",
+     "The computer wallpaper"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "True or False: Document dimensions should suit the intended output.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Document dimensions should suit the intended output.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: What should guide your choice of document dimensions?",
+    "choices": [
+     "The number of panels open",
+     "The color of the Toolbar",
+     "The intended use of the design",
+     "The computer wallpaper"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Review: What should guide your choice of document dimensions?",
+    "choices": [
+     "The number of panels open",
+     "The color of the Toolbar",
+     "The intended use of the design",
+     "The computer wallpaper"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which command can be used to insert an image into a design?",
+    "choices": [
+     "Select > Deselect",
+     "Edit > Undo",
+     "Window > Arrange",
+     "File > Place Embedded"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "True or False: Place Embedded can add an image to a Photoshop document.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Place Embedded can add an image to a Photoshop document.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Which command can be used to insert an image into a design?",
+    "choices": [
+     "Select > Deselect",
+     "Edit > Undo",
+     "Window > Arrange",
+     "File > Place Embedded"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Review: Which command can be used to insert an image into a design?",
+    "choices": [
+     "Select > Deselect",
+     "Edit > Undo",
+     "Window > Arrange",
+     "File > Place Embedded"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which tool helps position a placed photograph?",
+    "choices": [
+     "Move Tool",
+     "Eraser Tool",
+     "Spot Healing Brush",
+     "Eyedropper Tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "True or False: The Move Tool positions images and other elements.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? The Move Tool positions images and other elements.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Which tool helps position a placed photograph?",
+    "choices": [
+     "Move Tool",
+     "Eraser Tool",
+     "Spot Healing Brush",
+     "Eyedropper Tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Review: Which tool helps position a placed photograph?",
+    "choices": [
+     "Move Tool",
+     "Eraser Tool",
+     "Spot Healing Brush",
+     "Eyedropper Tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why should a poster use separate layers for its elements?",
+    "choices": [
+     "To make every edit permanent",
+     "To make elements easier to edit and organize",
+     "To prevent the document from opening",
+     "To remove the need for alignment"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "True or False: Separate layers help organize background, photos, shapes, and text.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Separate layers help organize background, photos, shapes, and text.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Why should a poster use separate layers for its elements?",
+    "choices": [
+     "To make every edit permanent",
+     "To make elements easier to edit and organize",
+     "To prevent the document from opening",
+     "To remove the need for alignment"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Review: Why should a poster use separate layers for its elements?",
+    "choices": [
+     "To make every edit permanent",
+     "To make elements easier to edit and organize",
+     "To prevent the document from opening",
+     "To remove the need for alignment"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does visual hierarchy help establish?",
+    "choices": [
+     "The file size",
+     "The order of layer names only",
+     "Which information viewers notice first",
+     "The number of tools used"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "True or False: Visual hierarchy makes the most important message easiest to notice.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Visual hierarchy makes the most important message easiest to notice.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: What does visual hierarchy help establish?",
+    "choices": [
+     "The file size",
+     "The order of layer names only",
+     "Which information viewers notice first",
+     "The number of tools used"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Review: What does visual hierarchy help establish?",
+    "choices": [
+     "The file size",
+     "The order of layer names only",
+     "Which information viewers notice first",
+     "The number of tools used"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What should a school event poster include?",
+    "choices": [
+     "Only decorative shapes",
+     "Only a background photo",
+     "Only a logo",
+     "A clear title and useful event details"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "True or False: A clear title and supporting details help communicate the message.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? A clear title and supporting details help communicate the message.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: What should a school event poster include?",
+    "choices": [
+     "Only decorative shapes",
+     "Only a background photo",
+     "Only a logo",
+     "A clear title and useful event details"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Review: What should a school event poster include?",
+    "choices": [
+     "Only decorative shapes",
+     "Only a background photo",
+     "Only a logo",
+     "A clear title and useful event details"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What should you inspect before exporting a finished poster?",
+    "choices": [
+     "Spelling, alignment, edges, and readability",
+     "Only the number of colors",
+     "Only the document name",
+     "Only the Toolbar position"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "True or False: Reviewing spelling, alignment, and image quality improves the final design.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? Reviewing spelling, alignment, and image quality improves the final design.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: What should you inspect before exporting a finished poster?",
+    "choices": [
+     "Spelling, alignment, edges, and readability",
+     "Only the number of colors",
+     "Only the document name",
+     "Only the Toolbar position"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Review: What should you inspect before exporting a finished poster?",
+    "choices": [
+     "Spelling, alignment, edges, and readability",
+     "Only the number of colors",
+     "Only the document name",
+     "Only the Toolbar position"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which format should you save as the editable working file?",
+    "choices": [
+     "MP4",
+     "PSD",
+     "TXT",
+     "CSV"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "True or False: PSD preserves an editable Photoshop project.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? PSD preserves an editable Photoshop project.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Which format should you save as the editable working file?",
+    "choices": [
+     "MP4",
+     "PSD",
+     "TXT",
+     "CSV"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Review: Which format should you save as the editable working file?",
+    "choices": [
+     "MP4",
+     "PSD",
+     "TXT",
+     "CSV"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which formats can be used to share a finished graphic?",
+    "choices": [
+     "PSD and DOCX only",
+     "XLSX and CSV",
+     "JPEG or PNG",
+     "MP3 or WAV"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "True or False: JPEG and PNG are common formats for sharing finished images.",
+    "choices": [
+     "True",
+     "False"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Knowledge check: Which statement correctly describes this lesson point? JPEG and PNG are common formats for sharing finished images.",
+    "choices": [
+     "The statement is correct",
+     "The statement is incorrect",
+     "The statement is unrelated to Photoshop",
+     "The statement describes a different tool"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Practical situation: Which formats can be used to share a finished graphic?",
+    "choices": [
+     "PSD and DOCX only",
+     "XLSX and CSV",
+     "JPEG or PNG",
+     "MP3 or WAV"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Review: Which formats can be used to share a finished graphic?",
+    "choices": [
+     "PSD and DOCX only",
+     "XLSX and CSV",
+     "JPEG or PNG",
+     "MP3 or WAV"
+    ],
+    "answer": 2
+   }
+  ]
+ }
+]

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}PixelGuide{% endblock %} | Learn Photoshop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <div class="logos"><img src="{{ url_for('static', filename='images/mmsu.png') }}" alt="Mariano Marcos State University seal"><img src="{{ url_for('static', filename='images/cte.png') }}" alt="MMSU College of Teacher Education logo"></div>
+    <a class="brand" href="{{ url_for('home') }}"><span>Pixel<span class="brand-light">Guide</span><small>PHOTOSHOP LEARNING LAB</small></span></a>
+    <div class="side-label">LEARNING SPACE</div>
+    <a class="nav-link {% if request.endpoint == 'home' %}active{% endif %}" href="{{ url_for('home') }}">Dashboard</a>
+    <a class="nav-link" href="{{ url_for('home') }}#modules">Learning modules</a>
+    <a class="nav-link {% if request.endpoint == 'activity' %}active{% endif %}" href="{{ url_for('activity') }}">Practice activities</a>
+    <a class="nav-link {% if request.endpoint == 'teacher' %}active{% endif %}" href="{{ url_for('teacher') }}">Progress report</a>
+    <div class="sidebar-bottom">
+      <div class="help-card"><b>Keep creating!</b><p>Small steps today. Better designs tomorrow.</p></div>
+      <div class="side-user"><div class="avatar">{{ (session.get('name','S') or 'S')[0]|upper }}</div><div><b>{{ session.get('name','Student') }}</b><small>Student account</small></div></div>
+    </div>
+  </aside>
+  <main class="main-area">
+    <header class="topbar">
+      <div class="mobile-brand"><div class="logos"><img src="{{ url_for('static', filename='images/mmsu.png') }}" alt="Mariano Marcos State University seal"><img src="{{ url_for('static', filename='images/cte.png') }}" alt="MMSU College of Teacher Education logo"></div> PixelGuide</div>
+      <div class="breadcrumb">Learning platform <span>/</span> <b>{% block crumb %}Dashboard{% endblock %}</b></div>
+      <div class="top-actions"><span class="streak">{{ session.get('xp',0) }} XP</span><div class="avatar small">{{ (session.get('name','S') or 'S')[0]|upper }}</div></div>
+    </header>
+    <nav class="mobile-nav"><a href="{{ url_for('home') }}">Dashboard</a><a href="{{ url_for('activity') }}">Practice</a><a href="{{ url_for('teacher') }}">Progress</a></nav>
+    <div class="page-content">{% block content %}{% endblock %}</div>
+    <footer>PIXELGUIDE <span>•</span> Learn, practice, create.
+      <div class="credits"><b>Developed by</b>
+        <ul><li>Allado, Khyzer Vonn Axzell</li><li>Corpuz, Christian Roz M.</li><li>Garcia, Nicole</li><li>Ramos, Gherly Anne T.</li></ul>
+      </div>
+    </footer>
+  </main>
+</div>
+</body>
+</html>

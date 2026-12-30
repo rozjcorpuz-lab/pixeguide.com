@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}Module Quiz{% endblock %}
+{% block crumb %}Quiz / {{ module.title }}{% endblock %}
+{% block content %}
+<a class="back-link" href="{{ url_for('module', module_id=module.id) }}">← Back to lesson</a>
+<div class="quiz-header"><div class="eyebrow">MODULE KNOWLEDGE CHECK</div><h1>{{ module.title }} Quiz</h1><p class="muted">Choose the best answer for each question. You need 35 out of 50 correct to complete this module.</p></div>
+{% if result %}
+<div class="result-card"><div class="result-score">{{ result.correct }}<small>/ {{ result.total }}</small></div><div><h2>{% if result.passed %}Great work! Module completed.{% else %}Good attempt! Keep practicing. {% endif %}</h2><p>You answered {{ result.correct }} question(s) correctly. {% if result.passed %}You earned {{ result.earned }} XP this time.{% else %}Review the explanations and try again.{% endif %}</p></div></div>
+{% for d in result.details %}<div class="feedback-card"><b>{{ loop.index }}. {% if d.correct %}✓ Correct{% else %}✕ Not quite{% endif %}</b><p>{{ module.quiz[loop.index0].q }}</p><p>Your answer: {{ module.quiz[loop.index0].choices[d.chosen|int] if d.chosen.isdigit() else 'No answer' }}</p>{% if not d.correct %}<p>Correct answer: <strong>{{ d.answer }}</strong></p>{% endif %}</div>{% endfor %}
+<div class="button-row"><a class="btn btn-primary" href="{{ url_for('quiz', module_id=module.id) }}">Try again</a><a class="btn btn-quiet" href="{{ url_for('home') }}">Return to dashboard</a></div>
+{% else %}
+<form method="post" class="quiz-form">
+{% for q in module.quiz %}{% set qi = loop.index0 %}
+<div class="question-card"><div class="question-count">QUESTION {{ loop.index }} OF {{ module.quiz|length }}</div><h3>{{ q.q }}</h3><div class="answer-list">
+{% for choice in q.choices %}{% set ci = loop.index0 %}<label class="answer-option"><input type="radio" name="q{{ qi }}" value="{{ ci }}" required><span class="answer-letter">{{ "ABCD"[ci] }}</span><span>{{ choice }}</span></label>{% endfor %}
+</div></div>
+{% endfor %}
+<button class="btn btn-primary submit-btn" type="submit">Submit answers →</button>
+</form>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,106 @@
+:root{--bg:#f6fbf7;--white:#fff;--mint:#e6f4ea;--line:#d3e9da;--text:#173524;--muted:#5b7565;--green:#15803d;--deep:#0f4d2a;--font:'Poppins',system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.65 var(--font)}
+h1,h2,h3{font-family:var(--font);line-height:1.25;margin:.4em 0}
+h1{font-size:clamp(28px,4vw,40px)} h2{font-size:25px} h3{font-size:19px}
+a{color:inherit;text-decoration:none} small{display:block}
+.muted{color:var(--muted)}
+.eyebrow,.module-category,.question-count,.side-label{font-size:12px;font-weight:600;color:var(--green)}
+.sidebar{position:fixed;inset:0 auto 0 0;width:250px;padding:24px 18px;background:var(--white);border-right:1px solid var(--line);display:flex;flex-direction:column;gap:6px;overflow-y:auto}
+.brand{display:flex;gap:10px;align-items:center;font:700 21px var(--font);margin-bottom:22px}
+.brand small{font:400 11px var(--font);color:var(--muted)}
+.brand-mark,.avatar{display:grid;place-items:center;flex:none;width:42px;height:42px;border-radius:50%;background:var(--green);color:#fff;font-weight:700}
+.avatar.small{width:34px;height:34px}
+.nav-link{display:flex;gap:10px;padding:11px 14px;border-radius:30px}
+.nav-link:hover,.nav-link.active{background:var(--mint);color:var(--deep);font-weight:600}
+.sidebar-bottom{margin-top:auto}
+.help-card{background:var(--mint);border-radius:16px;padding:14px;margin-bottom:14px}
+.help-card p{margin:4px 0;font-size:13px}
+.side-user,.top-actions{display:flex;align-items:center;gap:10px}
+.main-area{margin-left:250px}
+.topbar{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:14px 32px;background:var(--white);border-bottom:1px solid var(--line)}
+.mobile-brand,.mobile-nav{display:none}
+.streak,.pill,.xp-badge,.status,.lesson-tags span{display:inline-block;padding:4px 12px;border-radius:30px;background:var(--mint);color:var(--deep);font-size:12px;font-weight:600}
+.page-content{max-width:1200px;margin:auto;padding:32px}
+footer{text-align:center;color:var(--muted);padding:24px;font-size:12px}
+.btn,button{display:inline-block;border:1px solid var(--green);border-radius:30px;padding:10px 22px;background:var(--green);color:#fff;font:600 14px var(--font);cursor:pointer}
+.btn:hover,button:hover{background:var(--deep)}
+.btn-quiet{background:var(--white);color:var(--green)}
+.btn-quiet:hover{color:#fff}
+.full{display:block;text-align:center}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #6ee7a0;outline-offset:2px}
+.welcome-row,.section-heading,.bottom-banner,.activity-intro,.module-card-top,.module-meta,.report-title{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.name-form{display:flex;gap:8px}
+input:not([type=radio]){border:1px solid var(--line);border-radius:30px;padding:10px 16px;font:inherit;min-width:0}
+.hero-card,.module-hero{background:var(--deep);color:#fff;border-radius:24px;padding:36px;margin:22px 0;display:flex;justify-content:space-between;align-items:center;gap:30px}
+.hero-card h2{font-size:clamp(28px,4vw,42px)}
+.hero-card .btn{background:#fff;color:var(--deep);border-color:#fff}
+.hero-copy{max-width:520px}
+.hero-art{width:300px;flex:none}
+.art-window{background:#fff;color:var(--deep);border-radius:16px;overflow:hidden}
+.art-top{display:flex;gap:6px;align-items:center;padding:10px 14px;background:var(--mint);font-size:11px}
+.art-top i{width:8px;height:8px;border-radius:50%;background:var(--green)}
+.art-word{font:700 27px/1.3 var(--font);text-align:center;padding:30px 10px}
+.art-tools{display:flex;justify-content:space-around;padding:10px;border-top:1px solid var(--line)}
+.float-tag{display:none}
+.stats-grid,.module-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:22px 0}
+.stat-card,.module-card,.question-card,.lesson-card,.quiz-side,.feedback-card,.result-card,.report-card,.activity-intro{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:22px}
+.stat-card{display:flex;gap:16px;align-items:center}
+.stat-icon,.module-icon,.big-module-icon,.lesson-number,.activity-symbol,.quiz-side-icon,.answer-letter{display:grid;place-items:center;flex:none;width:46px;height:46px;border-radius:50%;background:var(--mint);color:var(--green);font-size:20px}
+.stat-card strong{display:block;font:700 26px var(--font)}
+.stat-card strong small{display:inline;font-size:13px}
+.stat-card span,.module-meta{font-size:12px;color:var(--muted)}
+.module-card{display:flex;flex-direction:column;gap:6px}
+.module-card:hover{border-color:var(--green)}
+.module-card p{color:var(--muted);flex:1}
+.card-progress,.report-track{height:8px;background:var(--mint);border-radius:8px;overflow:hidden}
+.card-progress span,.report-track span{display:block;height:100%;background:var(--green)}
+.card-link,.back-link{color:var(--green);font-weight:600}
+.bottom-banner{background:var(--mint);border-radius:20px;padding:26px}
+.lesson-layout{display:grid;grid-template-columns:2fr 1fr;gap:22px;align-items:start}
+.lesson-card{display:flex;gap:16px;margin-bottom:14px}
+.lesson-tip{font-size:13px;color:var(--green)}
+.quiz-reward{display:flex;gap:10px;margin:16px 0}
+.question-card,.feedback-card,.report-card{margin:16px 0}
+.answer-option{display:flex;align-items:center;gap:12px;padding:10px 14px;margin:10px 0;border:1px solid var(--line);border-radius:14px;cursor:pointer}
+.answer-option:hover,.answer-option:has(input:checked){background:var(--mint);border-color:var(--green)}
+.answer-option input{accent-color:var(--green)}
+.answer-letter{width:30px;height:30px;font-size:13px}
+.activity-intro{justify-content:flex-start}
+.activity-intro .pill{margin-left:auto}
+.result-card{display:flex;gap:22px;align-items:center}
+.result-score{font:700 46px var(--font);color:var(--green);white-space:nowrap}
+.result-score small{display:inline;font-size:20px}
+.button-row{display:flex;gap:10px;flex-wrap:wrap}
+.report-row{margin:18px 0}
+.notice{color:var(--muted);font-size:13px}
+@media(max-width:1050px){.module-grid{grid-template-columns:repeat(2,1fr)}.hero-art{display:none}}
+@media(max-width:760px){
+.sidebar,.breadcrumb{display:none}.main-area{margin:0}
+.mobile-brand{display:flex;gap:8px;align-items:center;font-weight:700}
+.mobile-nav{display:flex;justify-content:space-around;background:var(--white);border-bottom:1px solid var(--line);padding:8px;font-size:13px;font-weight:600;color:var(--green)}
+.topbar,.page-content{padding-left:18px;padding-right:18px}
+.stats-grid,.module-grid,.lesson-layout{grid-template-columns:1fr}
+.hero-card,.module-hero{padding:24px}.big-module-icon{display:none}}
+.video-card{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:16px;margin-bottom:16px}
+.video-card iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:12px}
+.logos{display:flex;gap:8px;align-items:center}
+.logos img{width:52px;height:52px;object-fit:contain}
+.sidebar .logos{margin-bottom:12px}
+.mobile-brand .logos img{width:32px;height:32px}
+.credits{margin-top:14px}
+.credits ul{list-style:none;padding:0;margin:4px 0;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 20px}
+.pre{white-space:pre-line}
+.tool-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.tool-card{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;background:var(--white);border:1px solid var(--line);border-radius:16px;padding:14px}
+.tool-card svg,.ws-tools svg{fill:none;stroke:var(--deep);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tool-card svg{width:52px;height:52px}
+.workspace{margin:0 0 16px;font-size:12px;font-weight:600;text-align:center}
+.ws-bar,.ws-tools,.ws-doc,.ws-panels div{border:2px solid var(--green);background:var(--white);border-radius:8px;padding:8px;margin:2px}
+.ws-options{background:var(--mint)}
+.ws-body{display:grid;grid-template-columns:70px 1fr 90px}
+.ws-tools svg{display:block;width:24px;height:24px;margin:10px auto}
+.ws-doc{display:grid;place-content:center;background:var(--mint)}
+.ws-panels{display:grid}
+.shot{display:block;max-width:100%;margin:14px 0;border:1px solid var(--line);border-radius:12px}
+.my-icon{width:52px;height:52px;object-fit:contain}

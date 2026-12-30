@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Progress Report{% endblock %}
+{% block crumb %}Progress report{% endblock %}
+{% block content %}
+<div class="quiz-header"><div class="eyebrow">LEARNING ANALYTICS</div><h1>Progress overview</h1><p class="muted">A simple view of this browser session's learning activity.</p></div>
+<div class="stats-grid"><div class="stat-card"><div><small>STUDENT</small><strong>{{ name }}</strong><span>Current learner</span></div></div><div class="stat-card"><div><small>MODULES COMPLETED</small><strong>{{ completed|length }}/{{ modules|length }}</strong><span>At least 35 of 50 correct</span></div></div><div class="stat-card"><div><small>TOTAL XP</small><strong>{{ xp }}</strong><span>Level {{ (xp // 100) + 1 }}</span></div></div></div>
+<div class="report-card"><h2>Module performance</h2><p class="muted">Best quiz score recorded for each module.</p>
+{% for m in modules %}{% set score = scores.get(m.id|string, 0) %}<div class="report-row"><div class="report-title"><b>{{ m.title }}</b><span>{{ score }}/{{ m.quiz|length }} correct</span></div><div class="report-track"><span style="width:{{ (score / m.quiz|length * 100)|int }}%"></span></div></div>{% endfor %}
+</div>
+<p class="notice">Demo limitation: this starter version stores progress in the current browser session. It is not yet a multi-student teacher system or a validated measure of Photoshop mastery.</p>
+{% endblock %}

@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block title %}{{ module.title }}{% endblock %}
+{% block crumb %}Learning modules / {{ module.title }}{% endblock %}
+{% block content %}
+<a class="back-link" href="{{ url_for('home') }}">← Back to dashboard</a>
+<div class="module-hero"><div><div class="eyebrow">MODULE {{ module.id }}</div><h1>{{ module.title }}</h1><p>{{ module.description }}</p></div></div>
+<div class="lesson-layout"><section><h2>Picture guide</h2>
+{% if module.id == 1 %}<figure class="workspace" aria-label="Diagram of the workspace layout">
+<div class="ws-bar">1. Menu Bar: File · Edit · Image · Layer · Type · Select</div>
+<div class="ws-bar ws-options">2. Options Bar: settings of the selected tool</div>
+<div class="ws-body"><div class="ws-tools">3. Toolbar{% for t in tools %}<svg viewBox="0 0 24 24"><path d="{{ icons[t[0]] }}"/></svg>{% endfor %}</div><div class="ws-doc">4. Document Window<br><small>your image appears here</small></div><div class="ws-panels"><div>5. Color</div><div>6. Properties</div><div>7. Layers</div></div></div>
+<figcaption>Simplified layout. Your screen may look different.</figcaption></figure>{% endif %}
+<div class="tool-grid">{% for icon, name, key, use in tools %}<div class="tool-card">{% set file = name|lower|replace(" ","-") ~ ".png" %}{% if file in my_icons %}<img class="my-icon" src="{{ url_for('static', filename='screenshots/icons/' ~ file) }}" alt="{{ name }} as seen in Photoshop">{% else %}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="{{ icons[icon] }}"/></svg>{% endif %}<b>{{ name }}</b><span class="pill">{{ key }}</span><small>{{ use }}</small></div>{% endfor %}</div>
+<p class="notice">Icons are simplified drawings and differ from the ones in Photoshop. Shortcuts shown are for Windows.</p>
+{% for s in shots %}<img class="shot" src="{{ url_for('static', filename='screenshots/' ~ s) }}" alt="Photoshop screenshot {{ loop.index }} for {{ module.title }}">{% endfor %}
+{% if videos %}<h2>Watch how it’s done</h2>
+{% for title, vid in videos %}
+<article class="video-card"><h3>{{ title }}</h3>
+<iframe src="https://www.youtube-nocookie.com/embed/{{ vid }}" title="{{ title }}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+<a class="card-link" href="https://www.youtube.com/watch?v={{ vid }}" target="_blank" rel="noopener">Open on YouTube</a></article>
+{% endfor %}{% endif %}
+<div class="lesson-card"><div><h3>Learning objectives</h3><ul>{% for x in module.objectives %}<li>{{ x }}</li>{% endfor %}</ul></div></div>
+<div class="section-heading compact"><div><div class="eyebrow">LEARNING CONTENT</div><h2>Lesson guide</h2></div></div>
+{% for title, body in module.lessons %}
+<article class="lesson-card"><div class="lesson-number">{{ loop.index }}</div><div><h3>{{ title }}</h3><p class="pre">{{ body }}</p></div></article>
+{% endfor %}
+<div class="lesson-card"><div><h3>Practical activity</h3><p class="pre">{{ module.activity }}</p><h3>Learning tip</h3><p>{{ module.tip }}</p></div></div>
+</section><aside class="quiz-side"><div class="eyebrow">KNOWLEDGE CHECK</div><h3>Ready to test yourself?</h3><p>Answer 50 questions about this module. Get at least 35 correct to complete it and earn 50 XP.</p><div class="quiz-reward"><div><b>50 XP reward</b><small>For completing this module</small></div></div><a class="btn btn-primary full" href="{{ url_for('quiz', module_id=module.id) }}">Take the quiz →</a></aside></div>
+{% endblock %}

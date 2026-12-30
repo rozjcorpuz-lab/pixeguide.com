@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}Practice Activities{% endblock %}
+{% block crumb %}Practice activities{% endblock %}
+{% block content %}
+<div class="quiz-header"><div class="eyebrow">INTERACTIVE PRACTICE • TOOL DETECTIVE</div><h1>Which tool would you use?</h1><p class="muted">Read each real-world editing situation and select the most suitable Photoshop tool.</p></div>
+<div class="activity-intro"><div><b>Tool Detective Challenge</b><p>5 situations • 5 points each • Best score: {{ best }}/5</p></div><span class="pill pill-blue">+5 XP per new best</span></div>
+{% if result %}
+<div class="result-card"><div class="result-score">{{ result.correct }}<small>/ {{ result.total }}</small></div><div><h2>Challenge complete!</h2><p>You earned {{ result.earned }} XP. Review the feedback below to strengthen your tool knowledge.</p></div></div>
+{% for d in result.details %}<div class="feedback-card"><b>{% if d.correct %}✓ Correct{% else %}✕ Keep practicing{% endif %}</b><p>{{ questions[loop.index0].prompt }}</p><p>Your answer: {{ d.chosen }}{% if not d.correct %} · Correct answer: <strong>{{ d.answer }}</strong>{% endif %}</p><small>{{ d.explain }}</small></div>{% endfor %}
+<a class="btn btn-primary" href="{{ url_for('activity') }}">Try challenge again →</a>
+{% else %}
+<form method="post" class="quiz-form">
+{% for q in questions %}{% set qi = loop.index0 %}
+<div class="question-card"><div class="question-count">SCENARIO 0{{ loop.index }} OF 05</div><h3>{{ q.prompt }}</h3><div class="answer-list">
+{% for choice in q.choices %}{% set ci = loop.index0 %}<label class="answer-option"><input type="radio" name="a{{ qi }}" value="{{ choice }}" required><span class="answer-letter">{{ "ABC"[ci] }}</span><span>{{ choice }}</span></label>{% endfor %}
+</div></div>
+{% endfor %}
+<button class="btn btn-primary submit-btn" type="submit">Check my answers →</button>
+</form>
+{% endif %}
+{% endblock %}
